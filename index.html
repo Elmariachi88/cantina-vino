@@ -288,6 +288,13 @@ select.inv-field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://w
 .pill-u{background:var(--bg);color:var(--text-3);border:1px solid var(--border-strong)}
 .toast-action{margin-left:10px;background:transparent;border:1px solid currentColor;color:inherit;font:inherit;font-weight:600;font-size:12px;padding:3px 10px;border-radius:20px;cursor:pointer;white-space:nowrap}
 
+/* Un testo senza spazi (un link incollato nelle note, un nome lunghissimo)
+   non deve allargare la pagina oltre lo schermo del telefono: va a capo
+   dentro la parola solo quando non c'è altro modo. break-word, non
+   anywhere: non cambia la larghezza minima dei pulsanti nelle righe flex,
+   quindi un'etichetta breve come "Prelevare" non viene mai spezzata. */
+#view{overflow-wrap:break-word}
+
 /* ─── Wine detail ─── */
 .detail-hero{height:140px;border-radius:var(--r);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;margin-bottom:16px}
 .detail-actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
@@ -572,10 +579,17 @@ select.inv-field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://w
     <input type="hidden" id="co-kind" value="wines">
     <input type="hidden" id="co-wine-id">
     <div style="font-size:13.5px;font-weight:500;color:var(--text);margin-bottom:12px" id="co-wine-name"></div>
-    <div class="form-group" style="margin-bottom:12px">
-      <label>Quantità</label>
-      <input type="number" id="co-qty" min="1" value="1">
+    <div class="form-grid" style="margin-bottom:12px">
+      <div class="form-group">
+        <label>Quantità</label>
+        <input type="number" id="co-qty" min="1" value="1">
+      </div>
+      <div class="form-group">
+        <label>Data</label>
+        <input type="date" id="co-date">
+      </div>
     </div>
+    <div id="co-cells" class="form-group" style="margin-bottom:12px;display:none"></div>
     <div class="form-group" style="margin-bottom:12px">
       <label>Motivo</label>
       <select id="co-reason">
@@ -618,9 +632,16 @@ select.inv-field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://w
       <label>Note di degustazione</label>
       <textarea id="t-notes" rows="3" placeholder="Occhio, naso, bocca, conclusioni..."></textarea>
     </div>
-    <div class="form-group" style="margin-bottom:16px">
+    <div class="form-group" style="margin-bottom:12px">
       <label>Abbinamento cibo</label>
       <input type="text" id="t-food" placeholder="es. Bistecca, pasta al ragù...">
+    </div>
+    <div id="t-open-row" style="display:none;margin-bottom:16px;padding:10px 12px;background:var(--bg);border:1px solid var(--border);border-radius:var(--rs)">
+      <label style="display:flex;align-items:flex-start;gap:8px;cursor:pointer;font-size:13px;color:var(--text)">
+        <input type="checkbox" id="t-open" style="margin-top:2px">
+        <span>🍾 Ho aperto una bottiglia della mia cantina <span style="color:var(--text-3)">(la tolgo dalle bottiglie e la segno tra le uscite)</span></span>
+      </label>
+      <div id="t-open-hint" style="font-size:11.5px;color:var(--text-3);margin-top:6px"></div>
     </div>
     <div class="form-footer">
       <button type="button" class="btn btn-outline" onclick="closeModal('tasting-modal')">Annulla</button>
@@ -1104,6 +1125,83 @@ const today = () => new Date().toISOString().split('T')[0];
 const year = () => new Date().getFullYear();
 const byDateDesc = (a,b) => (b.date||'').localeCompare(a.date||'') || (b._ts||0)-(a._ts||0);
 
+// ─── Registro dei movimenti di quantità (vini e distillati) ───
+// La quantità era un numero unico, e la sincronizzazione Drive tiene la
+// scheda modificata più di recente: bastava toccare lo stesso vino
+// sull'altro dispositivo (anche solo ⭐ preferito) perché una bottiglia
+// bevuta "ricomparisse", e due prelievi fatti in parallelo ne perdevano
+// uno. Ora ogni movimento è una voce con un id unico che non cambia mai
+// (qlog: {id: +/-n}) sopra una base (qbase): due dispositivi che hanno
+// registrato movimenti diversi li UNISCONO, in qualunque ordine si
+// sincronizzino. "quantity" resta salvata così com'è, ricalcolata a ogni
+// movimento, quindi tutto il resto dell'app continua a leggerla uguale.
+const _qid = () => (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+const _qsum = log => Object.values(log || {}).reduce((s, d) => s + (+d || 0), 0);
+// Prepara il registro su una scheda: le schede create prima di questa
+// funzione (senza qbase) partono dalla quantità che hanno. Se la quantità
+// salvata non torna con il registro — l'ha cambiata qualcosa fuori dal
+// registro, es. una versione vecchia dell'app su un altro dispositivo —
+// la differenza diventa una voce di correzione con id DETERMINISTICO
+// (legato a quella versione della scheda), così due dispositivi che la
+// vedono la registrano una volta sola, senza contarla due volte.
+function qtyLedger(item) {
+  if (!item.qlog || typeof item.qlog !== 'object') item.qlog = {};
+  const q = item.quantity || 0;
+  if (typeof item.qbase !== 'number') { item.qbase = q - _qsum(item.qlog); return item; }
+  const expect = Math.max(0, item.qbase + _qsum(item.qlog));
+  if (q !== expect) item.qlog['drift:' + (item._mt || 0)] = q - (item.qbase + _qsum(item.qlog));
+  return item;
+}
+function qtyRecompute(item) {
+  item.quantity = Math.max(0, (item.qbase || 0) + _qsum(item.qlog));
+  if (item.reservedQty != null && item.reservedQty > item.quantity) item.reservedQty = item.quantity || null;
+  return item;
+}
+// Form di modifica: la scheda salvata parte da quella esistente (così non si
+// perdono campi che il form non mostra: registro, _ts per l'ordine "più
+// recenti", e quelli che verranno) e la quantità applica SOLO la differenza
+// che l'utente ha scritto rispetto a quella mostrata all'apertura del form
+// (defaultValue). Se nel frattempo è arrivato un prelievo dall'altro
+// dispositivo e il campo non è stato toccato, quel prelievo resta.
+function _formQtyLedger(rec, existing, isEdit, inputId) {
+  if (!isEdit) { rec.qbase = rec.quantity || 0; rec.qlog = {}; return rec; }
+  const typed = rec.quantity;
+  for (const k of Object.keys(existing)) if (!(k in rec)) rec[k] = existing[k];
+  rec.quantity = existing.quantity || 0;
+  rec.qbase = existing.qbase; rec.qlog = Object.assign({}, existing.qlog);
+  const shown = intOrNull(document.getElementById(inputId)?.defaultValue) ?? 0;
+  qtyLedger(rec);
+  if (typed !== shown) qtyMove(rec, typed - shown, 'set:' + _qid());
+  return rec;
+}
+// Un movimento: delta positivo (acquisto, annullamento) o negativo
+// (prelievo, correzione). Restituisce l'id della voce.
+function qtyMove(item, delta, eventId) {
+  qtyLedger(item);
+  const id = eventId || ('m:' + _qid());
+  item.qlog[id] = delta;
+  qtyRecompute(item);
+  return id;
+}
+// Imposta una quantità assoluta (form di modifica) come movimento della
+// differenza, non sovrascrivendo il numero: un prelievo arrivato nel
+// frattempo dall'altro dispositivo resta conteggiato.
+function qtySet(item, newQty) {
+  qtyLedger(item);
+  const diff = newQty - (item.quantity || 0);
+  if (diff !== 0) qtyMove(item, diff, 'set:' + _qid());
+  return item;
+}
+// Fusione per la sincronizzazione: i campi "normali" vengono dalla versione
+// più recente (winner), le voci del registro dalle DUE versioni unite.
+function qtyMergeRecords(a, b, winner) {
+  const A = qtyLedger(Object.assign({}, a, { qlog: Object.assign({}, a.qlog) }));
+  const B = qtyLedger(Object.assign({}, b, { qlog: Object.assign({}, b.qlog) }));
+  const W = winner === a ? A : B;
+  const merged = Object.assign({}, W, { qlog: Object.assign({}, A.qlog, B.qlog) });
+  return qtyRecompute(merged);
+}
+
 // Escaping HTML per dati inseriti dall'utente (nome, note, ecc.) — evita che
 // caratteri come < > " rompano il markup o vengano interpretati come tag.
 function esc(s) {
@@ -1275,6 +1373,10 @@ function goto(route) {
 }
 window.addEventListener('hashchange', () => {
   const route = decodeURIComponent(window.location.hash.slice(1))||'/';
+  // Cambiando pagina (anche col tasto Indietro del telefono) un modal rimasto
+  // aperto resterebbe sopra la pagina nuova e, salvandolo, agirebbe sul vino
+  // della pagina precedente: lo chiudiamo.
+  document.querySelectorAll('.modal-backdrop.open').forEach(m => m.classList.remove('open'));
   // Se l'app è bloccata da PIN, un cambio di rotta (anche automatico) non
   // deve mai disegnare il contenuto sotto la schermata di blocco.
   if (typeof hasPinSet === 'function' && hasPinSet() && !isUnlocked()) { showLockScreen(route); return; }
@@ -1578,6 +1680,8 @@ async function viewDashboard() {
       <button type="button" class="btn btn-outline btn-sm" onclick="shareBackup()">Salva su Drive / condividi</button>
     </div>
   </div>` : ''}
+
+  ${syncBannerHtml()}
 
   ${overdueCandidates.length ? `
   <div class="card" style="border-left:3px solid var(--pill-m)">
@@ -2265,6 +2369,7 @@ function bindWineForm(editId) {
         criticScores: existingWine.criticScores || [],
         favorite: !!existingWine.favorite
       };
+      _formQtyLedger(wine, existingWine, editId, 'wf-quantity');
       // Se la quantità è stata ridotta sotto le bottiglie già riservate,
       // le riserva si abbassa di conseguenza invece di restare un numero
       // più alto della quantità reale (mai negativo, mai un dato incoerente
@@ -3709,13 +3814,22 @@ async function _askBottlesToRemove(kind, id) {
 }
 async function _removeSomeBottles(kind, res) {
   const { removed, item } = res;
-  const before = JSON.parse(JSON.stringify(item));
-  item.quantity = Math.max(0, (item.quantity || 0) - removed);
-  if (item.reservedQty != null && item.reservedQty > item.quantity) item.reservedQty = item.quantity || null;
+  const adjId = 'adj:' + _qid();
+  qtyMove(item, -removed, adjId);
+  const freed = _coFreeCells(item, false);
   await DB.put(kind, item);
   render(currentRoute);
+  // L'annullamento aggiunge una voce di compenso invece di rimettere la
+  // vecchia copia della scheda: una copia vecchia avrebbe cancellato anche
+  // ciò che fosse cambiato nel frattempo (e la sync avrebbe riportato la
+  // rimozione dall'altro dispositivo).
   toast(`${removed} bottiglia/e tolta/e — ne restano ${item.quantity}`, 'success',
-        {label:'Annulla', fn: async () => { await DB.put(kind, before); render(currentRoute); toast('Quantità ripristinata', 'success'); }});
+        {label:'Annulla', fn: async () => {
+          const cur = await DB.get(kind, item.id); if (!cur) return;
+          qtyMove(cur, removed, 'undo:' + adjId);
+          if (freed.length) cur.zoneCells = wineZoneCells(cur).concat(freed);
+          await DB.put(kind, cur); render(currentRoute); toast('Quantità ripristinata', 'success');
+        }});
 }
 async function toggleWineFavorite(id) {
   try {
@@ -3767,35 +3881,94 @@ function openCheckoutModal(id, name, qty, kind) {
   document.getElementById('co-qty').value = qty>0 ? 1 : 0;
   document.getElementById('co-reason').value = 'Consumato';
   document.getElementById('co-notes').value = '';
+  // Data modificabile: un prelievo segnato il giorno dopo (la cena di
+  // Capodanno annotata il 2 gennaio) finisce nell'anno giusto delle statistiche.
+  document.getElementById('co-date').value = today();
+  const cellsBox = document.getElementById('co-cells');
+  cellsBox.style.display = 'none'; cellsBox.innerHTML = '';
+  document.getElementById('co-qty').oninput = null;
   openModal('checkout-modal');
+  _coRenderCells(id, kind);
+}
+// Una cella della mappa = una bottiglia: se il prelievo lascia più celle
+// assegnate che bottiglie, si sceglie qui QUALE posizione si è svuotata
+// (preselezionate le ultime assegnate). Senza, la mappa continuava a
+// mostrare in cantina bottiglie già bevute.
+async function _coRenderCells(id, kind) {
+  const box = document.getElementById('co-cells');
+  const [item, zones] = await Promise.all([DB.get(kind, id), DB.getAll('cellarZones')]);
+  if (!item || document.getElementById('co-wine-id').value !== id) return;
+  const cells = wineZoneCells(item).map((c, i) => ({ c, i, z: zones.find(z => z.id === c.zoneId) })).filter(x => x.z);
+  if (!cells.length) return;
+  box.innerHTML = `<label>Da quale posizione della mappa?</label>
+    <div style="display:flex;flex-direction:column;gap:4px;font-size:12.5px">${cells.map(x =>
+      `<label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-weight:400"><input type="checkbox" data-co-cell="${x.i}"> ${esc(x.z.name)} · fila ${x.c.row}, colonna ${x.c.col}</label>`).join('')}</div>`;
+  box.style.display = '';
+  const qtyEl = document.getElementById('co-qty');
+  const preselect = () => {
+    const n = Math.max(0, parseInt(qtyEl.value, 10) || 0);
+    const need = Math.max(0, cells.length - Math.max(0, (item.quantity || 0) - n));
+    const boxes = Array.from(box.querySelectorAll('[data-co-cell]'));
+    boxes.forEach((b, k) => { b.checked = k >= boxes.length - need; });
+  };
+  qtyEl.oninput = preselect;
+  preselect();
+}
+// Toglie dalla scheda le celle da liberare dopo un prelievo/rimozione:
+// esattamente quante ne avanzano rispetto alle bottiglie rimaste, prima
+// quelle spuntate nel modale, poi (se non bastano) le ultime assegnate.
+function _coFreeCells(item, useModal = true) {
+  const cells = wineZoneCells(item).slice();
+  const need = cells.length - (item.quantity || 0);
+  if (need <= 0) return [];
+  const picked = useModal ? Array.from(document.querySelectorAll('#co-cells [data-co-cell]:checked')).map(b => parseInt(b.dataset.coCell, 10)) : [];
+  const order = picked.concat(cells.map((_, i) => i).reverse().filter(i => !picked.includes(i)));
+  const drop = new Set(order.slice(0, need));
+  const freed = cells.filter((_, i) => drop.has(i));
+  item.zoneCells = cells.filter((_, i) => !drop.has(i));
+  item.zoneId = null; item.zoneRow = null; item.zoneCol = null;
+  return freed;
+}
+// Il prelievo vero e proprio, usato sia dal modale "Prelevare" sia dalla
+// degustazione con "ho aperto una bottiglia": stessa voce nel registro,
+// stessa uscita, stesse celle liberate. Restituisce l'id dell'uscita.
+async function doCheckout(kind, id, qty, opts = {}) {
+  const checkoutStore = kind === 'distillates' ? 'distillateCheckouts' : 'checkouts';
+  const fk = kind === 'distillates' ? 'distillateId' : 'wineId';
+  const item = await DB.get(kind,id);
+  if(!item) throw new Error(kind==='distillates' ? 'Distillato non trovato' : 'Vino non trovato');
+  if(qty > (item.quantity||0)) throw new Error('Quantità superiore alle bottiglie disponibili');
+  // L'uscita e la voce nel registro della scheda condividono lo stesso id:
+  // "co:<id uscita>" — così l'annullamento ("undo:co:<id uscita>") e la
+  // sincronizzazione sanno sempre a quale prelievo si riferiscono.
+  // (qtyRecompute adegua anche le riservate, se il prelievo scende sotto.)
+  const checkoutId = _qid();
+  qtyMove(item, -qty, 'co:' + checkoutId);
+  const freedCells = _coFreeCells(item, !!opts.cellsFromModal);
+  await DB.put(kind,item);
+  await DB.add(checkoutStore, Object.assign({id:checkoutId, [fk]:id, date: opts.date || today(), quantity:qty,
+    reason: opts.reason || 'Consumato', notes: opts.notes || ''
+  }, freedCells.length ? {freedCells} : {}));
+  return checkoutId;
 }
 async function saveCheckout() {
   const kind = document.getElementById('co-kind')?.value === 'distillates' ? 'distillates' : 'wines';
-  const checkoutStore = kind === 'distillates' ? 'distillateCheckouts' : 'checkouts';
-  const fk = kind === 'distillates' ? 'distillateId' : 'wineId';
   const id = document.getElementById('co-wine-id').value;
   const btn = document.getElementById('co-confirm-btn');
   let qty = parseInt(document.getElementById('co-qty').value,10);
   if(!Number.isFinite(qty) || qty < 1) qty = 1;
   btn.disabled = true;
   try {
-    const item = await DB.get(kind,id);
-    if(!item) { toast(kind==='distillates' ? 'Distillato non trovato' : 'Vino non trovato','error'); return; }
-    if(qty > (item.quantity||0)) { toast('Quantità superiore alle bottiglie disponibili','error'); return; }
-    item.quantity = Math.max(0, (item.quantity||0) - qty);
-    // Come nel form di modifica: se il prelievo porta la quantità sotto le
-    // bottiglie già riservate, le riservate si adeguano invece di restare
-    // un numero più alto di quante ne restano davvero.
-    if (item.reservedQty != null && item.reservedQty > item.quantity) item.reservedQty = item.quantity || null;
-    await DB.put(kind,item);
-    await DB.add(checkoutStore, Object.assign({[fk]:id, date:today(), quantity:qty,
-      reason:document.getElementById('co-reason').value,
-      notes:document.getElementById('co-notes').value.trim()
-    }));
+    await doCheckout(kind, id, qty, {
+      date: document.getElementById('co-date')?.value || today(),
+      reason: document.getElementById('co-reason').value,
+      notes: document.getElementById('co-notes').value.trim(),
+      cellsFromModal: true
+    });
     closeModal('checkout-modal');
     toast(`${qty} bottiglia/e prelevata/e!`,'success');
     render(currentRoute);
-  } catch(e) { toast('Errore: '+e.message,'error'); }
+  } catch(e) { toast(/superiore|trovato/.test(e.message) ? e.message : 'Errore: '+e.message,'error'); }
   finally { btn.disabled = false; }
 }
 
@@ -3809,7 +3982,25 @@ function openTastingModal(id, name, kind) {
   document.getElementById('t-rating').value = 4;
   document.getElementById('t-notes').value = '';
   document.getElementById('t-food').value = '';
+  document.getElementById('t-open-row').style.display = 'none';
+  document.getElementById('t-open').checked = false;
   openModal('tasting-modal');
+  if (kind === 'wines') _tastingOpenOption(id);
+}
+// Chi beve una bottiglia spesso segna solo la degustazione, e la quantità
+// restava quella di prima. L'opzione è solo per i vini (una bottiglia di
+// distillato aperta non è finita) e solo se ce n'è almeno una in cantina.
+// Spuntata di default — tranne se oggi c'è già un prelievo di questo vino:
+// chi ha già usato "Prelevare" non deve vedersela scalare due volte.
+async function _tastingOpenOption(id) {
+  const [w, outs] = await Promise.all([DB.get('wines', id), DB.getByIndex('checkouts', 'wineId', id)]);
+  if (!w || document.getElementById('t-wine-id').value !== id || (w.quantity || 0) < 1) return;
+  const todayOut = outs.filter(c => c.date === today()).reduce((s, c) => s + (c.quantity || 0), 0);
+  document.getElementById('t-open').checked = todayOut === 0;
+  document.getElementById('t-open-hint').textContent = todayOut
+    ? `Oggi hai già prelevato ${todayOut} ${todayOut === 1 ? 'bottiglia' : 'bottiglie'} di questo vino: lascia vuoto per non toglierne un'altra.`
+    : `In cantina: ${w.quantity} ${w.quantity === 1 ? 'bottiglia' : 'bottiglie'}. Togli la spunta se l'hai assaggiato altrove.`;
+  document.getElementById('t-open-row').style.display = '';
 }
 async function saveTasting() {
   const kind = document.getElementById('t-kind')?.value === 'distillates' ? 'distillates' : 'wines';
@@ -3822,14 +4013,21 @@ async function saveTasting() {
     let rating = parseInt(document.getElementById('t-rating').value,10);
     if(!Number.isFinite(rating)) rating = 4;
     rating = Math.max(1, Math.min(5, rating));
+    const date = document.getElementById('t-date').value||today();
+    const opened = kind === 'wines' && document.getElementById('t-open-row').style.display !== 'none' && document.getElementById('t-open').checked;
+    // Prima la bottiglia (può fallire se nel frattempo è finita), poi la
+    // degustazione: mai una degustazione salvata con un prelievo a metà.
+    const checkoutId = opened ? await doCheckout('wines', id, 1, { date, reason: 'Consumato', notes: 'Aperta per la degustazione' }) : null;
     await DB.add(tastingStore, Object.assign({[fk]:id,
-      date:document.getElementById('t-date').value||today(),
+      date,
       rating,
       notes:document.getElementById('t-notes').value.trim(),
       food:document.getElementById('t-food').value.trim()
     }));
     closeModal('tasting-modal');
-    toast('Degustazione salvata!','success');
+    if (checkoutId) toast('Degustazione salvata · 1 bottiglia tolta dalla cantina', 'success',
+      {label:'Rimetti la bottiglia', fn: () => undoCheckout('wines', checkoutId)});
+    else toast('Degustazione salvata!','success');
     render(currentRoute);
   } catch(e) { toast('Errore: '+e.message,'error'); }
   finally { btn.disabled = false; }
@@ -4242,6 +4440,7 @@ function bindDistillateForm(editId) {
         menuPrice: existing.menuPrice ?? null,
         zoneCells: existing.zoneCells || []
       };
+      _formQtyLedger(item, existing, editId, 'df-quantity');
       if (item.reservedQty != null && item.reservedQty > item.quantity) {
         item.reservedQty = item.quantity || null;
         toast('Le bottiglie riservate sono state adeguate alla nuova quantità', '');
@@ -5902,12 +6101,13 @@ async function savePurchase() {
   try {
     const item = await DB.get(kind, itemId);
     if(!item) { toast(kind==='distillates' ? 'Distillato non trovato' : 'Vino non trovato','error'); return; }
-    await DB.add(purchaseStore, Object.assign({[fk]:itemId, date: document.getElementById('pu-date').value||today(),
+    const purchaseId = _qid();
+    await DB.add(purchaseStore, Object.assign({id: purchaseId, [fk]:itemId, date: document.getElementById('pu-date').value||today(),
       quantity: qty,
       pricePerBottle: numOrNull(document.getElementById('pu-price').value),
       seller: document.getElementById('pu-seller').value.trim()
     }));
-    item.quantity = (item.quantity||0) + qty;
+    qtyMove(item, qty, 'pu:' + purchaseId);
     await DB.put(kind, item);
     closeModal('purchase-modal');
     toast('Acquisto registrato!','success');
@@ -5952,7 +6152,19 @@ async function undoCheckout(kind, id) {
   if (!c) return;
   const item = await DB.get(kind, c[fk]);
   try {
-    if (item) { item.quantity = (item.quantity||0) + (c.quantity||0); await DB.put(kind, item); }
+    // "undo:<id uscita>": se lo stesso prelievo viene annullato su due
+    // dispositivi, la voce ha lo stesso id e conta una volta sola.
+    if (item) {
+      qtyMove(item, c.quantity || 0, 'undo:co:' + id);
+      // Le posizioni liberate da quel prelievo tornano occupate, se nel
+      // frattempo nessun'altra bottiglia le ha prese.
+      if (Array.isArray(c.freedCells) && c.freedCells.length) {
+        const all = (await DB.getAll('wines')).concat(await DB.getAll('distillates')).filter(x => x.id !== item.id);
+        const taken = new Set(all.flatMap(x => wineZoneCells(x).map(z => z.zoneId + ':' + z.row + ':' + z.col)));
+        item.zoneCells = wineZoneCells(item).concat(c.freedCells.filter(z => !taken.has(z.zoneId + ':' + z.row + ':' + z.col)));
+      }
+      await DB.put(kind, item);
+    }
     await DB.del(store, id);
     toast('Uscita annullata', 'success');
     render(currentRoute);
@@ -6398,7 +6610,7 @@ function viewSettings() {
       <p style="font-size:12px;color:var(--text-3);margin-bottom:8px">L'app vede solo i file che crea lei in Drive. Tiene allineati PC e telefono tramite un file nella cartella "cantina vino": le modifiche dei due dispositivi vengono unite, quella più recente vince. Serve il Client ID Google (impostazione una tantum, da fare su ogni dispositivo).</p>
       <input type="text" id="gd-client" placeholder="Client ID Google (xxxx.apps.googleusercontent.com)" value="${esc(_lsGet('cantina-gdrive-client'))}" style="width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:var(--rs);background:var(--bg);color:var(--text);margin-bottom:8px">
       <label style="display:flex;gap:8px;align-items:center;font-size:12.5px;margin-bottom:6px;cursor:pointer"><input type="checkbox" ${_lsGet('cantina-gdrive-auto')==='1'?'checked':''} onchange="driveSetAuto(this.checked)"> Sincronizza automaticamente (all'apertura e dopo ogni modifica)</label>
-      <div id="gd-status" style="font-size:12px;color:var(--text-3);margin-bottom:10px">${(()=>{const t=parseInt(_lsGet('cantina-gdrive-last')||'0',10);return t?'Ultima sincronizzazione: '+new Date(t).toLocaleString('it-IT'):'Mai sincronizzato';})()}</div>
+      <div id="gd-status" style="font-size:12px;color:var(--text-3);margin-bottom:10px"></div>
       <div class="action-row">
         <button type="button" class="btn btn-outline btn-sm" onclick="driveSaveClientId()">Salva Client ID</button>
         <button type="button" class="btn btn-primary btn-sm" onclick="driveSyncNow()">Sincronizza ora</button>
@@ -7203,11 +7415,23 @@ async function _syncMerge(remote){
   for(const s of DB.ALL_STORES){
     const loc=await DB.getAll(s), rem=(remote&&remote[s])||[];
     const map=new Map(loc.map(x=>[x.id,x]));
+    const withQty = s === 'wines' || s === 'distillates';
     for(const r of rem){
       const l=map.get(r.id);
       const tk=s+':'+r.id;
       if(tombs[tk] && tombs[tk]>=(r._mt||0)){ continue; }
       if(!l){ await DB.put(s,r,true); map.set(r.id,r); changed++; }
+      else if (withQty) {
+        // Vini e distillati: i campi dalla versione più recente, la quantità
+        // dalle voci del registro di ENTRAMBE (vedi qtyMergeRecords). Il
+        // risultato tiene il _mt del vincitore: l'altro dispositivo, alla
+        // sua sync, calcola esattamente la stessa unione.
+        const winner = (r._mt||0)>(l._mt||0) ? r : l;
+        const m = qtyMergeRecords(l, r, winner);
+        const sameAsLocal = winner === l && m.quantity === l.quantity
+          && Object.keys(m.qlog).length === Object.keys(l.qlog||{}).length && typeof l.qbase === 'number';
+        if (!sameAsLocal) { await DB.put(s,m,true); map.set(r.id,m); changed++; }
+      }
       else if((r._mt||0)>(l._mt||0)){ await DB.put(s,r,true); map.set(r.id,r); changed++; }
     }
     for(const [id,x] of Array.from(map)){
@@ -7239,19 +7463,48 @@ async function driveSync(interactive){
     const r=await _gdUpload(tok,folder,SYNC_NAME,JSON.stringify(out),fid);
     _lsSet(GD_FILE_KEY,r.id||fid);
     _lsSet(GD_LAST_KEY,String(Date.now()));
+    _lsSet(GD_ERR_KEY,'');
     if(changed>0 && typeof render==='function'){ try{ render(currentRoute); }catch(e){} }
     return {changed};
-  } finally { _syncing=false; _syncUi(); }
+  } finally { _syncing=false; _syncUi(); _syncBanner(); }
 }
+// Ultimo errore della sincronizzazione (vuoto = l'ultimo tentativo è andato
+// bene). Prima la sync automatica falliva in silenzio (solo un messaggio in
+// console): sul telefono, dopo un riavvio, Google spesso non concede il
+// permesso senza un tocco dell'utente, e i due dispositivi smettevano di
+// allinearsi senza che nessuno lo sapesse — le quantità sembravano "non
+// aggiornarsi". Ora l'errore resta visibile in Home e in Impostazioni.
+const GD_ERR_KEY='cantina-gdrive-err';
+function _gdErr(){ try{ const v=_lsGet(GD_ERR_KEY); return v?JSON.parse(v):null; }catch(e){ return null; } }
+function _gdSetErr(e){ _lsSet(GD_ERR_KEY, JSON.stringify({msg:String(e&&e.message||e), at:Date.now()})); _syncUi(); _syncBanner(); }
 function _syncUi(){
   const el=document.getElementById('gd-status'); if(!el) return;
-  const t=parseInt(_lsGet(GD_LAST_KEY)||'0',10);
-  el.textContent=t?('Ultima sincronizzazione: '+new Date(t).toLocaleString('it-IT')):'Mai sincronizzato';
+  const t=parseInt(_lsGet(GD_LAST_KEY)||'0',10), err=_gdErr();
+  el.textContent=(t?('Ultima sincronizzazione: '+new Date(t).toLocaleString('it-IT')):'Mai sincronizzato')
+    + (err ? ' · ⚠️ ultimo tentativo non riuscito ('+new Date(err.at).toLocaleString('it-IT')+'): '+err.msg : '');
+  el.style.color = err ? 'var(--pill-d)' : '';
+}
+// Avviso in Home: solo se la sync automatica è attiva e l'ultimo tentativo è
+// fallito. Il pulsante è un tocco dell'utente, quindi Google può mostrare la
+// sua finestra di conferma (in automatico, senza tocco, il browser la blocca).
+function syncBannerHtml(){
+  const err=_gdErr();
+  if(!_autoOn() || !err) return '';
+  return `<div class="card" id="gd-banner" style="border-left:3px solid var(--pill-d)">
+    <div class="card-title"><span>☁️ Sincronizzazione Drive in pausa</span></div>
+    <p style="font-size:12.5px;color:var(--text-2);margin:-6px 0 10px">L'ultimo tentativo automatico non è riuscito (${esc(err.msg)}). Finché non riprende, quello che fai qui non arriva sull'altro dispositivo, e viceversa.</p>
+    <button type="button" class="btn btn-primary btn-sm" onclick="driveSyncNow()">Sincronizza ora</button>
+  </div>`;
+}
+function _syncBanner(){
+  const el=document.getElementById('gd-banner'), html=syncBannerHtml();
+  if(el){ if(html) el.outerHTML=html; else el.remove(); }
+  else if(html && (!currentRoute || currentRoute==='/')) document.getElementById('view')?.insertAdjacentHTML('afterbegin', html);
 }
 async function driveSyncNow(){
   if(!_lsGet(GD_CLIENT_KEY)){ toast('Prima imposta il Client ID Google','error'); return; }
   try{ toast('Sincronizzo con Drive…',''); const r=await driveSync(true); if(r) toast(r.changed?`Sincronizzato: ${r.changed} modifiche ricevute da Drive`:'Sincronizzato: tutto aggiornato','success'); }
-  catch(e){ toast('Drive: '+e.message,'error'); }
+  catch(e){ _gdSetErr(e); toast('Drive: '+e.message,'error'); }
 }
 async function driveBackupNow(){
   if(!_lsGet(GD_CLIENT_KEY)){ toast('Prima imposta il Client ID Google','error'); return; }
@@ -7266,7 +7519,7 @@ function driveSaveClientId(){
 function driveSetAuto(on){ _lsSet(GD_AUTO_KEY,on?'1':''); if(on) driveSyncNow(); }
 function _autoOn(){ return _lsGet(GD_AUTO_KEY)==='1' && !!_lsGet(GD_CLIENT_KEY); }
 // Sincronizzazione automatica: all'apertura, al ritorno sull'app e ~25 s dopo ogni modifica (in silenzio; se Google chiede conferma, basta "Sincronizza ora")
-async function _autoSync(){ if(!_autoOn()||_syncing) return; try{ await driveSync(false); }catch(e){ console.warn('Sync automatica non riuscita:',e.message); } }
+async function _autoSync(){ if(!_autoOn()||_syncing) return; try{ await driveSync(false); _syncBanner(); }catch(e){ console.warn('Sync automatica non riuscita:',e.message); _gdSetErr(e); } }
 DB.onChange(()=>{ if(_syncing||!_autoOn()) return; clearTimeout(_gdSyncTimer); _gdSyncTimer=setTimeout(_autoSync,25000); });
 document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') _autoSync(); });
 setTimeout(_autoSync,4000);
@@ -7528,6 +7781,7 @@ function viewFileSyncCard() {
 }
 // ─── Settings bind ───
 function bindSettings() {
+  _syncUi();
   document.getElementById('import-sheet-file')?.addEventListener('change', function() { importSheet(this); });
   document.getElementById('import-file')?.addEventListener('change', function() { importData(this); });
   document.getElementById('btn-paste-import')?.addEventListener('click', showPasteImport);
