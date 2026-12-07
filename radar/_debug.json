@@ -1,18 +1,18 @@
 {
  "rejects": [
   {
-   "shop": "signorvino",
-   "wine": "b112",
-   "title": "Greco Di Tuffo Cutizzi",
-   "brand": "Signorvino",
-   "why": "produttore diverso"
-  },
-  {
    "shop": "bernabei",
    "wine": "b002",
    "title": "Pecorino Giocheremo con i Fiori Torre dei Beati 2025",
    "brand": "Torre dei Beati",
    "why": "denominazione diversa"
+  },
+  {
+   "shop": "signorvino",
+   "wine": "b112",
+   "title": "Greco Di Tuffo Cutizzi",
+   "brand": "Signorvino",
+   "why": "produttore diverso"
   },
   {
    "shop": "callmewine",
@@ -50,18 +50,18 @@
    "why": "parole in più: pescaresi"
   },
   {
-   "shop": "wineshop",
-   "wine": "b256",
-   "title": "Refosco dal Peduncolo Rosso Rodaro 2021",
-   "brand": "",
-   "why": "denominazione diversa"
-  },
-  {
    "shop": "signorvino",
    "wine": "b169",
    "title": "Lambrusco Di Sorbara Leclisse",
    "brand": "Signorvino",
    "why": "produttore diverso"
+  },
+  {
+   "shop": "wineshop",
+   "wine": "b256",
+   "title": "Refosco dal Peduncolo Rosso Rodaro 2021",
+   "brand": "",
+   "why": "denominazione diversa"
   },
   {
    "shop": "signorvino",
@@ -92,18 +92,18 @@
    "why": "formato o confezione diversa"
   },
   {
-   "shop": "vinocom",
-   "wine": "b034",
-   "title": "Montepulciano d'Abruzzo Riserva DOC Mo Cantina Tollo 2020 0,75 ℓ",
-   "brand": "",
-   "why": "la pagina aggiunge riserva"
-  },
-  {
    "shop": "bernabei",
    "wine": "b030",
    "title": "Trebbiano D'Abruzzo Masciarelli 2024",
    "brand": "Masciarelli",
    "why": "denominazione diversa"
+  },
+  {
+   "shop": "vinocom",
+   "wine": "b034",
+   "title": "Montepulciano d'Abruzzo Riserva DOC Mo Cantina Tollo 2020 0,75 ℓ",
+   "brand": "",
+   "why": "la pagina aggiunge riserva"
   },
   {
    "shop": "signorvino",
@@ -155,13 +155,6 @@
    "why": "formato o confezione diversa"
   },
   {
-   "shop": "bernabei",
-   "wine": "b030",
-   "title": "Trebbiano D'Abruzzo Riserva Marina Cvetic Masciarelli 2024",
-   "brand": "Masciarelli",
-   "why": "la pagina aggiunge riserva"
-  },
-  {
    "shop": "signorvino",
    "wine": "b203",
    "title": "Colli Bolognesi Pignoletto Frizzante Bio",
@@ -169,18 +162,25 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "vinocom",
-   "wine": "b035",
-   "title": "Montepulciano d'Abruzzo DOP Cantina Tollo 2025 0,75 ℓ",
-   "brand": "",
-   "why": "denominazione diversa"
-  },
-  {
    "shop": "svinando",
    "wine": "b030",
    "title": "\"Villa Gemma\" Cerasuolo d'Abruzzo Superiore DOC 2025",
    "brand": "Masciarelli",
    "why": "la pagina aggiunge superiore"
+  },
+  {
+   "shop": "bernabei",
+   "wine": "b030",
+   "title": "Trebbiano D'Abruzzo Riserva Marina Cvetic Masciarelli 2024",
+   "brand": "Masciarelli",
+   "why": "la pagina aggiunge riserva"
+  },
+  {
+   "shop": "vinocom",
+   "wine": "b035",
+   "title": "Montepulciano d'Abruzzo DOP Cantina Tollo 2025 0,75 ℓ",
+   "brand": "",
+   "why": "denominazione diversa"
   },
   {
    "shop": "signorvino",
@@ -225,11 +225,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "callmewine",
-   "wine": "b029",
-   "title": "Trebbiano d'Abruzzo 'Castello di Semivicoli' Masciarelli 2019",
-   "brand": "Masciarelli",
-   "why": "parole in più: semivicoli"
+   "shop": "svinando",
+   "wine": "b033",
+   "title": "\"Cagiolo\" Montepulciano d'Abruzzo Riserva DOP 2020",
+   "brand": "Tollo",
+   "why": "la pagina aggiunge riserva"
   },
   {
    "shop": "wineshop",
@@ -239,18 +239,18 @@
    "why": "formato o confezione diversa"
   },
   {
-   "shop": "svinando",
-   "wine": "b033",
-   "title": "\"Cagiolo\" Montepulciano d'Abruzzo Riserva DOP 2020",
-   "brand": "Tollo",
-   "why": "la pagina aggiunge riserva"
-  },
-  {
    "shop": "signorvino",
    "wine": "b244",
    "title": "Friuli Colli Orientali Schioppettino",
    "brand": "Signorvino",
    "why": "produttore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b033",
+   "title": "\"Mo\" Montepulciano D'Abruzzo DOP Riserva 2020",
+   "brand": "Tollo",
+   "why": "la pagina aggiunge riserva"
   },
   {
    "shop": "wineshop",
@@ -267,11 +267,11 @@
    "why": "formato o confezione diversa"
   },
   {
-   "shop": "callmewine",
-   "wine": "b029",
-   "title": "Trebbiano d'Abruzzo 'Castello di Semivicoli' Masciarelli 2022",
-   "brand": "Masciarelli",
-   "why": "parole in più: semivicoli"
+   "shop": "signorvino",
+   "wine": "b257",
+   "title": "Collio Friulano Mario Schiopetto",
+   "brand": "Signorvino",
+   "why": "parole in più: mario"
   },
   {
    "shop": "vinocom",
@@ -281,32 +281,11 @@
    "why": "denominazione o vitigno diverso: primitivo"
   },
   {
-   "shop": "signorvino",
-   "wine": "b257",
-   "title": "Collio Friulano Mario Schiopetto",
-   "brand": "Signorvino",
-   "why": "parole in più: mario"
-  },
-  {
    "shop": "wineshop",
    "wine": "b359",
    "title": "Cinque Terre Costa da Posa Cantina Cinque Terre 2022",
    "brand": "",
    "why": "parole in più: posa"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b033",
-   "title": "\"Mo\" Montepulciano D'Abruzzo DOP Riserva 2020",
-   "brand": "Tollo",
-   "why": "la pagina aggiunge riserva"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b029",
-   "title": "Trebbiano d'Abruzzo Riserva 'Marina Cvetic' Masciarelli 2021",
-   "brand": "Masciarelli",
-   "why": "la pagina aggiunge riserva"
   },
   {
    "shop": "vinocom",
@@ -330,11 +309,88 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "callmewine",
+   "wine": "b029",
+   "title": "Trebbiano d'Abruzzo 'Castello di Semivicoli' Masciarelli 2019",
+   "brand": "Masciarelli",
+   "why": "parole in più: semivicoli"
+  },
+  {
    "shop": "vinocom",
    "wine": "b047",
    "title": "Terre di Chieti IGP Pecorino Premium Tenuta Ulisse 2025 0,75 ℓ",
    "brand": "",
    "why": "denominazione o vitigno diverso: pecorino"
+  },
+  {
+   "shop": "signorvino",
+   "wine": "b297",
+   "title": "Friuli Colli Orientali Schioppettino",
+   "brand": "Signorvino",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b029",
+   "title": "Trebbiano d'Abruzzo 'Castello di Semivicoli' Masciarelli 2022",
+   "brand": "Masciarelli",
+   "why": "parole in più: semivicoli"
+  },
+  {
+   "shop": "signorvino",
+   "wine": "b326",
+   "title": "Roma Bianco Bellone Tore Bio",
+   "brand": "Signorvino",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b034",
+   "title": "\"Cagiolo\" Montepulciano d'Abruzzo Riserva DOP 2020",
+   "brand": "Tollo",
+   "why": "la pagina aggiunge riserva"
+  },
+  {
+   "shop": "vinocom",
+   "wine": "b049",
+   "title": "Vino Spumante di Qualità Brut Pecorino Tenuta Ulisse 0,75 ℓ",
+   "brand": "",
+   "why": "la pagina aggiunge spumante"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b029",
+   "title": "Trebbiano d'Abruzzo Riserva 'Marina Cvetic' Masciarelli 2021",
+   "brand": "Masciarelli",
+   "why": "la pagina aggiunge riserva"
+  },
+  {
+   "shop": "signorvino",
+   "wine": "b340",
+   "title": "Roma Malvasia Puntinata Nymera",
+   "brand": "Signorvino",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "wineshop",
+   "wine": "b370",
+   "title": "Rossese di Dolceacqua Ramoino 2023",
+   "brand": "",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "bernabei",
+   "wine": "b059",
+   "title": "Bianca Degli Svevi Manfredi Bianco Re Manfredi 2025",
+   "brand": "Re Manfredi",
+   "why": "denominazione diversa"
+  },
+  {
+   "shop": "vinocom",
+   "wine": "b049",
+   "title": "Terre di Chieti IGP Pecorino Premium Tenuta Ulisse 2025 0,75 ℓ",
+   "brand": "",
+   "why": "parole in più: premium"
   },
   {
    "shop": "callmewine",
@@ -345,10 +401,31 @@
   },
   {
    "shop": "signorvino",
-   "wine": "b297",
-   "title": "Friuli Colli Orientali Schioppettino",
+   "wine": "b346",
+   "title": "Piemonte Viognier Estrosa",
    "brand": "Signorvino",
    "why": "produttore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b035",
+   "title": "\"Cagiolo\" Montepulciano d'Abruzzo Riserva DOP 2020",
+   "brand": "Tollo",
+   "why": "la pagina aggiunge riserva"
+  },
+  {
+   "shop": "signorvino",
+   "wine": "b353",
+   "title": "Lazio Syrah Tellus",
+   "brand": "Signorvino",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "wineshop",
+   "wine": "b384",
+   "title": "Valtellina Superiore Sassella Riserva Rainoldi 2016",
+   "brand": "",
+   "why": "la pagina aggiunge riserva"
   },
   {
    "shop": "callmewine",
@@ -366,87 +443,10 @@
   },
   {
    "shop": "signorvino",
-   "wine": "b326",
-   "title": "Roma Bianco Bellone Tore Bio",
-   "brand": "Signorvino",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "vinocom",
-   "wine": "b049",
-   "title": "Vino Spumante di Qualità Brut Pecorino Tenuta Ulisse 0,75 ℓ",
-   "brand": "",
-   "why": "la pagina aggiunge spumante"
-  },
-  {
-   "shop": "signorvino",
-   "wine": "b340",
-   "title": "Roma Malvasia Puntinata Nymera",
-   "brand": "Signorvino",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "wineshop",
-   "wine": "b370",
-   "title": "Rossese di Dolceacqua Ramoino 2023",
-   "brand": "",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b034",
-   "title": "\"Cagiolo\" Montepulciano d'Abruzzo Riserva DOP 2020",
-   "brand": "Tollo",
-   "why": "la pagina aggiunge riserva"
-  },
-  {
-   "shop": "bernabei",
-   "wine": "b059",
-   "title": "Bianca Degli Svevi Manfredi Bianco Re Manfredi 2025",
-   "brand": "Re Manfredi",
-   "why": "denominazione diversa"
-  },
-  {
-   "shop": "vinocom",
-   "wine": "b049",
-   "title": "Terre di Chieti IGP Pecorino Premium Tenuta Ulisse 2025 0,75 ℓ",
-   "brand": "",
-   "why": "parole in più: premium"
-  },
-  {
-   "shop": "signorvino",
-   "wine": "b346",
-   "title": "Piemonte Viognier Estrosa",
-   "brand": "Signorvino",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "signorvino",
-   "wine": "b353",
-   "title": "Lazio Syrah Tellus",
-   "brand": "Signorvino",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "wineshop",
-   "wine": "b384",
-   "title": "Valtellina Superiore Sassella Riserva Rainoldi 2016",
-   "brand": "",
-   "why": "la pagina aggiunge riserva"
-  },
-  {
-   "shop": "signorvino",
    "wine": "b357",
    "title": "Colli Di Luni Vermentino Etichetta Grigia",
    "brand": "Signorvino",
    "why": "produttore diverso"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b035",
-   "title": "\"Cagiolo\" Montepulciano d'Abruzzo Riserva DOP 2020",
-   "brand": "Tollo",
-   "why": "la pagina aggiunge riserva"
   },
   {
    "shop": "wineshop",
@@ -470,17 +470,17 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "bernabei",
-   "wine": "b070",
-   "title": "Rosato Il Rogito Cantine Del Notaio 2024",
-   "brand": "Cantine Del Notaio",
-   "why": "denominazione diversa"
-  },
-  {
    "shop": "vinocom",
    "wine": "b059",
    "title": "Basilicata IGT Bianca degli Svevi Re Manfredi 2025 0,75 ℓ",
    "brand": "",
+   "why": "denominazione diversa"
+  },
+  {
+   "shop": "bernabei",
+   "wine": "b070",
+   "title": "Rosato Il Rogito Cantine Del Notaio 2025",
+   "brand": "Cantine Del Notaio",
    "why": "denominazione diversa"
   },
   {
@@ -498,18 +498,18 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "callmewine",
-   "wine": "b048",
-   "title": "Montepulciano d'Abruzzo 'Ulisse' Tenuta Ulisse 2024",
-   "brand": "Tenuta Ulisse",
-   "why": "denominazione diversa"
-  },
-  {
    "shop": "signorvino",
    "wine": "b439",
    "title": "Franciacorta Brut Cuv&eacute;e Royale",
    "brand": "Signorvino",
    "why": "produttore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b070",
+   "title": "\"Il Preliminare\" Basilicata IGT 2024",
+   "brand": "Cantine del Notaio",
+   "why": "denominazione diversa"
   },
   {
    "shop": "bernabei",
@@ -533,18 +533,18 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "svinando",
+   "wine": "b070",
+   "title": "\"L'Atto\" Basilicata IGT",
+   "brand": "Cantine del Notaio",
+   "why": "denominazione diversa"
+  },
+  {
    "shop": "wineshop",
    "wine": "b415",
    "title": "Botticino Uve di Mattina Tognazzi 2023",
    "brand": "",
    "why": "produttore diverso"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b070",
-   "title": "\"Il Preliminare\" Basilicata IGT 2024",
-   "brand": "Cantine del Notaio",
-   "why": "denominazione diversa"
   },
   {
    "shop": "signorvino",
@@ -554,6 +554,13 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "svinando",
+   "wine": "b077",
+   "title": "Cir&ograve; Bianco DOC \"Segno Librandi\" 2025",
+   "brand": "Librandi",
+   "why": "denominazione diversa"
+  },
+  {
    "shop": "bernabei",
    "wine": "b115",
    "title": "Furore Bianco Costa d'Amalfi Cantine A. Sammarco 2025",
@@ -561,18 +568,18 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "callmewine",
+   "wine": "b048",
+   "title": "Montepulciano d'Abruzzo 'Ulisse' Tenuta Ulisse 2024",
+   "brand": "Tenuta Ulisse",
+   "why": "denominazione diversa"
+  },
+  {
    "shop": "tannico",
    "wine": "b028",
    "title": "Montepulciano d’Abruzzo DOC \"Marina Cvetic\" 2022 - Masciarelli",
    "brand": "Masciarelli",
    "why": "parole in più: marina cvetic"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b070",
-   "title": "\"L'Atto\" Basilicata IGT",
-   "brand": "Cantine del Notaio",
-   "why": "denominazione diversa"
   },
   {
    "shop": "signorvino",
@@ -589,25 +596,11 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "svinando",
-   "wine": "b077",
-   "title": "Cir&ograve; Bianco DOC \"Segno Librandi\" 2025",
-   "brand": "Librandi",
-   "why": "denominazione diversa"
-  },
-  {
    "shop": "tannico",
    "wine": "b028",
    "title": "Montepulciano d’Abruzzo DOC \"Marina Cvetic\" 2022 - Masciarelli",
    "brand": "Masciarelli",
    "why": "parole in più: marina cvetic"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b059",
-   "title": "Manfredi Bianco Terre degli Svevi - Re Manfredi 2024",
-   "brand": "Terre degli Svevi - Re Manfredi",
-   "why": "denominazione diversa"
   },
   {
    "shop": "signorvino",
@@ -624,6 +617,13 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "svinando",
+   "wine": "b077",
+   "title": "\"Asylia\" Bianco Melissa DOC 2025",
+   "brand": "Librandi",
+   "why": "denominazione diversa"
+  },
+  {
    "shop": "bernabei",
    "wine": "b139",
    "title": "Taurasi Riserva Piano Di Montevergine Feudi Di San Gregorio 2019",
@@ -635,13 +635,6 @@
    "wine": "b070",
    "title": "Basilicata IGT Il Rogito Cantine del Notaio 2025 0,75 ℓ",
    "brand": "",
-   "why": "denominazione diversa"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b077",
-   "title": "\"Asylia\" Bianco Melissa DOC 2025",
-   "brand": "Librandi",
    "why": "denominazione diversa"
   },
   {
@@ -659,13 +652,6 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "bernabei",
-   "wine": "b164",
-   "title": "Tramonti Costa d'Amalfi Bianco Cantine A. Sammarco 2025",
-   "brand": "Cantine A. Sammarco",
-   "why": "produttore diverso"
-  },
-  {
    "shop": "svinando",
    "wine": "b077",
    "title": "\"Critone\" Calabria IGT Bianco 2025",
@@ -673,25 +659,18 @@
    "why": "denominazione diversa"
   },
   {
+   "shop": "bernabei",
+   "wine": "b164",
+   "title": "Tramonti Costa d'Amalfi Bianco Cantine A. Sammarco 2025",
+   "brand": "Cantine A. Sammarco",
+   "why": "produttore diverso"
+  },
+  {
    "shop": "tannico",
    "wine": "b029",
    "title": "Trebbiano d’Abruzzo DOC \"Marina Cvetic\" 2024 - Masciarelli",
    "brand": "Masciarelli",
    "why": "parole in più: marina cvetic"
-  },
-  {
-   "shop": "bernabei",
-   "wine": "b165",
-   "title": "Aglianico Fidelis Cantina Del Taburno 2021",
-   "brand": "Cantina Del Taburno",
-   "why": "parole in più: fidelis"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b070",
-   "title": "Rosato 'Il Rogito' Cantine del Notaio 2023",
-   "brand": "Cantine del Notaio",
-   "why": "denominazione diversa"
   },
   {
    "shop": "signorvino",
@@ -708,11 +687,11 @@
    "why": "parole in più: lorenzo"
   },
   {
-   "shop": "vinocom",
-   "wine": "b077",
-   "title": "Cirò DOC Bianco Segno Librandi 2025 0,75 ℓ, vino bianco",
-   "brand": "",
-   "why": "parole in più: segno"
+   "shop": "bernabei",
+   "wine": "b165",
+   "title": "Aglianico Fidelis Cantina Del Taburno 2021",
+   "brand": "Cantina Del Taburno",
+   "why": "parole in più: fidelis"
   },
   {
    "shop": "tannico",
@@ -722,11 +701,25 @@
    "why": "parole in più: marina cvetic"
   },
   {
+   "shop": "vinocom",
+   "wine": "b077",
+   "title": "Cirò DOC Bianco Segno Librandi 2025 0,75 ℓ, vino bianco",
+   "brand": "",
+   "why": "parole in più: segno"
+  },
+  {
    "shop": "signorvino",
    "wine": "b535",
    "title": "Ruch&egrave; di Castagnole Monferrato Laccento",
    "brand": "Signorvino",
    "why": "produttore diverso"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b059",
+   "title": "Manfredi Bianco Terre degli Svevi - Re Manfredi 2024",
+   "brand": "Terre degli Svevi - Re Manfredi",
+   "why": "denominazione diversa"
   },
   {
    "shop": "vinocom",
@@ -743,11 +736,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "tannico",
-   "wine": "b029",
-   "title": "Trebbiano D'Abruzzo DOC \"Castello di Semivicoli\" 2022 - Masciarelli",
-   "brand": "Masciarelli",
-   "why": "parole in più: semivicoli"
+   "shop": "bernabei",
+   "wine": "b172",
+   "title": "Barbera D'Alba Superiore Giacomo Fenocchio 2023",
+   "brand": "Giacomo Fenocchio",
+   "why": "produttore diverso"
   },
   {
    "shop": "signorvino",
@@ -757,24 +750,17 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "tannico",
+   "wine": "b029",
+   "title": "Trebbiano D'Abruzzo DOC \"Castello di Semivicoli\" 2022 - Masciarelli",
+   "brand": "Masciarelli",
+   "why": "parole in più: semivicoli"
+  },
+  {
    "shop": "svinando",
    "wine": "b094",
    "title": "\"Pecorello\" Calabria IGT Bianco 2025",
    "brand": "Ippolito 1845",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "vinocom",
-   "wine": "b077",
-   "title": "Calabria IGT Bianco Critone Librandi 2025 0,75 ℓ",
-   "brand": "",
-   "why": "denominazione diversa"
-  },
-  {
-   "shop": "bernabei",
-   "wine": "b172",
-   "title": "Barbera D'Alba Superiore Giacomo Fenocchio 2023",
-   "brand": "Giacomo Fenocchio",
    "why": "produttore diverso"
   },
   {
@@ -785,11 +771,11 @@
    "why": "parole in più: villa gemma"
   },
   {
-   "shop": "callmewine",
-   "wine": "b073",
-   "title": "Cirò Rosso Riserva 'Duca Sanfelice' Librandi 2022",
-   "brand": "Librandi",
-   "why": "la pagina non dice superiore"
+   "shop": "vinocom",
+   "wine": "b077",
+   "title": "Calabria IGT Bianco Critone Librandi 2025 0,75 ℓ",
+   "brand": "",
+   "why": "denominazione diversa"
   },
   {
    "shop": "signorvino",
@@ -806,18 +792,18 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "vinocom",
-   "wine": "b082",
-   "title": "Calabria IGT Mantonico Efeso Librandi 2024 0,75 ℓ",
-   "brand": "",
-   "why": "produttore diverso"
-  },
-  {
    "shop": "svinando",
    "wine": "b105",
    "title": "\"Munazei\" Bianco Lacryma Christi del Vesuvio DOC 2025",
    "brand": "Casa Setaro",
    "why": "parole in più: munazei"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b070",
+   "title": "Rosato 'Il Rogito' Cantine del Notaio 2023",
+   "brand": "Cantine del Notaio",
+   "why": "denominazione diversa"
   },
   {
    "shop": "tannico",
@@ -827,10 +813,10 @@
    "why": "parole in più: villa gemma"
   },
   {
-   "shop": "callmewine",
-   "wine": "b075",
-   "title": "Gaglioppo Rosato 'A Vita 2025",
-   "brand": "'A Vita",
+   "shop": "vinocom",
+   "wine": "b082",
+   "title": "Calabria IGT Mantonico Efeso Librandi 2024 0,75 ℓ",
+   "brand": "",
    "why": "produttore diverso"
   },
   {
@@ -839,6 +825,13 @@
    "title": "Gattinara",
    "brand": "Signorvino",
    "why": "produttore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b105",
+   "title": "\"Munazei\" Rosso Lacryma Christi del Vesuvio DOC 2025",
+   "brand": "Casa Setaro",
+   "why": "colore diverso"
   },
   {
    "shop": "vinocom",
@@ -855,20 +848,6 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "svinando",
-   "wine": "b105",
-   "title": "\"Munazei\" Rosso Lacryma Christi del Vesuvio DOC 2025",
-   "brand": "Casa Setaro",
-   "why": "colore diverso"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b077",
-   "title": "Cirò Bianco 'Segno' Librandi 2025",
-   "brand": "Librandi",
-   "why": "parole in più: segno"
-  },
-  {
    "shop": "signorvino",
    "wine": "b536",
    "title": "Gattinara",
@@ -883,11 +862,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "bernabei",
-   "wine": "b230",
-   "title": "Lambrusco Di Sorbara Vigna del Cristo Cavicchioli 2025",
-   "brand": "Cavicchioli",
-   "why": "parole in più: cristo"
+   "shop": "svinando",
+   "wine": "b105",
+   "title": "\"Munazei\" Rosato Lacryma Christi del Vesuvio DOC 2025",
+   "brand": "Casa Setaro",
+   "why": "colore diverso"
   },
   {
    "shop": "vinocom",
@@ -897,18 +876,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b105",
-   "title": "\"Munazei\" Rosato Lacryma Christi del Vesuvio DOC 2025",
-   "brand": "Casa Setaro",
-   "why": "colore diverso"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b077",
-   "title": "Cirò Rosato 'Segno' Librandi 2025",
-   "brand": "Librandi",
-   "why": "colore diverso"
+   "shop": "bernabei",
+   "wine": "b230",
+   "title": "Lambrusco Di Sorbara Vigna del Cristo Cavicchioli 2025",
+   "brand": "Cavicchioli",
+   "why": "parole in più: cristo"
   },
   {
    "shop": "signorvino",
@@ -916,6 +888,13 @@
    "title": "Gattinara Riserva",
    "brand": "Signorvino",
    "why": "produttore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b112",
+   "title": "\"Cutizzi\" Greco di Tufo DOCG Riserva 2024",
+   "brand": "Feudi di San Gregorio",
+   "why": "la pagina aggiunge riserva"
   },
   {
    "shop": "bernabei",
@@ -933,30 +912,16 @@
   },
   {
    "shop": "callmewine",
-   "wine": "b077",
-   "title": "Cirò Rosso 'Segno' Librandi 2025",
+   "wine": "b073",
+   "title": "Cirò Rosso Riserva 'Duca Sanfelice' Librandi 2022",
    "brand": "Librandi",
-   "why": "colore diverso"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b112",
-   "title": "\"Cutizzi\" Greco di Tufo DOCG Riserva 2024",
-   "brand": "Feudi di San Gregorio",
-   "why": "la pagina aggiunge riserva"
+   "why": "la pagina non dice superiore"
   },
   {
    "shop": "signorvino",
    "wine": "b537",
    "title": "Barolo",
    "brand": "Signorvino",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "vinocom",
-   "wine": "b094",
-   "title": "Calabria IGT Bianco Critone Librandi 2025 0,75 ℓ",
-   "brand": "",
    "why": "produttore diverso"
   },
   {
@@ -974,10 +939,10 @@
    "why": "parole in più: trentenare"
   },
   {
-   "shop": "callmewine",
-   "wine": "b082",
-   "title": "Mantonicoz' L'Acino 2021",
-   "brand": "L'Acino",
+   "shop": "vinocom",
+   "wine": "b094",
+   "title": "Calabria IGT Bianco Critone Librandi 2025 0,75 ℓ",
+   "brand": "",
    "why": "produttore diverso"
   },
   {
@@ -995,6 +960,13 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "svinando",
+   "wine": "b126",
+   "title": "\"Cumal&egrave;\" Fiano Paestum IGP 2024",
+   "brand": "Casebianche",
+   "why": "produttore diverso"
+  },
+  {
    "shop": "vinocom",
    "wine": "b094",
    "title": "Calabria IGT Passito Le Passule Librandi 2025 500 ㎖",
@@ -1009,18 +981,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b126",
-   "title": "\"Cumal&egrave;\" Fiano Paestum IGP 2024",
-   "brand": "Casebianche",
-   "why": "produttore diverso"
-  },
-  {
    "shop": "callmewine",
-   "wine": "b084",
-   "title": "Cirò Rosato 'Etichetta Storica' Scala 2025",
-   "brand": "Scala",
-   "why": "parole in più: storica"
+   "wine": "b075",
+   "title": "Gaglioppo Rosato 'A Vita 2025",
+   "brand": "'A Vita",
+   "why": "produttore diverso"
   },
   {
    "shop": "signorvino",
@@ -1044,13 +1009,6 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "vinocom",
-   "wine": "b109",
-   "title": "Aversa DOC Asprinio Vite Maritata I Borboni 2025 0,75 ℓ",
-   "brand": "",
-   "why": "parole in più: vite maritata"
-  },
-  {
    "shop": "svinando",
    "wine": "b139",
    "title": "\"Piano di Montevergine\" Taurasi Riserva DOCG 2018",
@@ -1058,11 +1016,18 @@
    "why": "la pagina aggiunge riserva"
   },
   {
+   "shop": "vinocom",
+   "wine": "b109",
+   "title": "Aversa DOC Asprinio Vite Maritata I Borboni 2025 0,75 ℓ",
+   "brand": "",
+   "why": "parole in più: vite maritata"
+  },
+  {
    "shop": "callmewine",
-   "wine": "b084",
-   "title": "Cirò Rosso Classico Superiore 'Etichetta Storica' Scala 2024",
-   "brand": "Scala",
-   "why": "la pagina aggiunge superiore"
+   "wine": "b077",
+   "title": "Cirò Bianco 'Segno' Librandi 2025",
+   "brand": "Librandi",
+   "why": "parole in più: segno"
   },
   {
    "shop": "signorvino",
@@ -1079,13 +1044,6 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "bernabei",
-   "wine": "b250",
-   "title": "Traminer Aromatico Ca' Bolani 2025",
-   "brand": "Ca' Bolani",
-   "why": "produttore diverso"
-  },
-  {
    "shop": "svinando",
    "wine": "b140",
    "title": "\"Eremo San Quirico\" Irpinia Campi Taurasini DOC",
@@ -1093,11 +1051,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "callmewine",
-   "wine": "b084",
-   "title": "Rosato 'Desueto' Nevio Scala 2023",
-   "brand": "Scala Nevio",
-   "why": "denominazione diversa"
+   "shop": "bernabei",
+   "wine": "b250",
+   "title": "Traminer Aromatico Ca' Bolani 2025",
+   "brand": "Ca' Bolani",
+   "why": "produttore diverso"
   },
   {
    "shop": "signorvino",
@@ -1105,6 +1063,13 @@
    "title": "Verduno Pelaverga",
    "brand": "Signorvino",
    "why": "produttore diverso"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b077",
+   "title": "Cirò Rosato 'Segno' Librandi 2025",
+   "brand": "Librandi",
+   "why": "colore diverso"
   },
   {
    "shop": "wineshop",
@@ -1135,11 +1100,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "callmewine",
-   "wine": "b086",
-   "title": "Cirò Rosso Classico Superiore Riserva 'A Vita 2020",
-   "brand": "'A Vita",
-   "why": "la pagina aggiunge riserva"
+   "shop": "bernabei",
+   "wine": "b257",
+   "title": "Friulano Schiopetto 2024",
+   "brand": "Schiopetto",
+   "why": "denominazione diversa"
   },
   {
    "shop": "signorvino",
@@ -1149,11 +1114,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "bernabei",
-   "wine": "b257",
-   "title": "Friulano Schiopetto 2024",
-   "brand": "Schiopetto",
-   "why": "denominazione diversa"
+   "shop": "callmewine",
+   "wine": "b077",
+   "title": "Cirò Rosso 'Segno' Librandi 2025",
+   "brand": "Librandi",
+   "why": "colore diverso"
   },
   {
    "shop": "tannico",
@@ -1163,17 +1128,17 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "callmewine",
-   "wine": "b088",
-   "title": "Cirò Bianco L'Arciglione - Cataldo Calabretta 2025",
-   "brand": "Calabretta Cataldo",
-   "why": "parole in più: arciglione"
-  },
-  {
    "shop": "signorvino",
    "wine": "b546",
    "title": "Barbaresco Serraboella",
    "brand": "Signorvino",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b082",
+   "title": "Mantonicoz' L'Acino 2021",
+   "brand": "L'Acino",
    "why": "produttore diverso"
   },
   {
@@ -1184,25 +1149,18 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "tannico",
-   "wine": "b079",
-   "title": "Terre di Cosenza DOC \"Pollino\" 2021 - Calabrese",
-   "brand": "Giuseppe Calabrese",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b088",
-   "title": "Cirò Rosato L'Arciglione - Cataldo Calabretta 2025",
-   "brand": "Calabretta Cataldo",
-   "why": "colore diverso"
-  },
-  {
    "shop": "svinando",
    "wine": "b158",
    "title": "\"Radici\" Fiano d'Avellino DOCG 2024",
    "brand": "Mastroberardino",
    "why": "parole in più: radici"
+  },
+  {
+   "shop": "tannico",
+   "wine": "b079",
+   "title": "Terre di Cosenza DOC \"Pollino\" 2021 - Calabrese",
+   "brand": "Giuseppe Calabrese",
+   "why": "produttore diverso"
   },
   {
    "shop": "signorvino",
@@ -1212,10 +1170,31 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "callmewine",
+   "wine": "b084",
+   "title": "Cirò Rosato 'Etichetta Storica' Scala 2025",
+   "brand": "Scala",
+   "why": "parole in più: storica"
+  },
+  {
    "shop": "wineshop",
    "wine": "b547",
    "title": "Dolcetto di Diano d'Alba Sorì del Ricchino Rizieri 2025",
    "brand": "",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b163",
+   "title": "\"Vico Riviera 99\" Falanghina Beneventano IGP 2025",
+   "brand": "Nativ",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "tannico",
+   "wine": "b079",
+   "title": "Terre di Cosenza DOC \"Pollino\" 2021 - Calabrese",
+   "brand": "Giuseppe Calabrese",
    "why": "produttore diverso"
   },
   {
@@ -1226,31 +1205,24 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "tannico",
-   "wine": "b079",
-   "title": "Terre di Cosenza DOC \"Pollino\" 2021 - Calabrese",
-   "brand": "Giuseppe Calabrese",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b088",
-   "title": "Cirò Rosso Clas. Sup. Riserva L'Arciglione - Cataldo Calabretta 2019",
-   "brand": "Calabretta Cataldo",
-   "why": "la pagina aggiunge riserva"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b163",
-   "title": "\"Vico Riviera 99\" Falanghina Beneventano IGP 2025",
-   "brand": "Nativ",
-   "why": "produttore diverso"
-  },
-  {
    "shop": "signorvino",
    "wine": "b549",
    "title": "Barbera D'Asti Lavignone",
    "brand": "Signorvino",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b084",
+   "title": "Cirò Rosso Classico Superiore 'Etichetta Storica' Scala 2024",
+   "brand": "Scala",
+   "why": "la pagina aggiunge superiore"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b165",
+   "title": "Aglianico del Taburno DOCG",
+   "brand": "La Fortezza",
    "why": "produttore diverso"
   },
   {
@@ -1268,13 +1240,6 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b165",
-   "title": "Aglianico del Taburno DOCG",
-   "brand": "La Fortezza",
-   "why": "produttore diverso"
-  },
-  {
    "shop": "bernabei",
    "wine": "b259",
    "title": "Chardonnay Feudi Di Romans 2025",
@@ -1287,6 +1252,13 @@
    "title": "Taurasi DOCG Riserva Piano di Montevergine Feudi di San Gregorio 20...",
    "brand": "",
    "why": "la pagina aggiunge riserva"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b167",
+   "title": "\"Trentenare\" IGP Paestum Fiano 2025",
+   "brand": "San Salvatore 1988",
+   "why": "denominazione diversa"
   },
   {
    "shop": "tannico",
@@ -1303,10 +1275,10 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b167",
-   "title": "\"Trentenare\" IGP Paestum Fiano 2025",
-   "brand": "San Salvatore 1988",
+   "shop": "callmewine",
+   "wine": "b084",
+   "title": "Rosato 'Desueto' Nevio Scala 2023",
+   "brand": "Scala Nevio",
    "why": "denominazione diversa"
   },
   {
@@ -1338,13 +1310,6 @@
    "why": "la pagina aggiunge riserva"
   },
   {
-   "shop": "callmewine",
-   "wine": "b095",
-   "title": "Cirò Rosso Classico 'Solagi' Caparra & Siciliani 2022",
-   "brand": "Caparra & Siciliani",
-   "why": "la pagina aggiunge classico"
-  },
-  {
    "shop": "signorvino",
    "wine": "b568",
    "title": "Ruch&egrave; di Castagnole Monferrato Laccento",
@@ -1352,17 +1317,17 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "callmewine",
+   "wine": "b086",
+   "title": "Cirò Rosso Classico Superiore Riserva 'A Vita 2020",
+   "brand": "'A Vita",
+   "why": "la pagina aggiunge riserva"
+  },
+  {
    "shop": "bernabei",
    "wine": "b265",
    "title": "Pinot Grigio Ramato Sirch 2025",
    "brand": "Sirch",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "tannico",
-   "wine": "b087",
-   "title": "Terre di Cosenza DOC \"Pollino\" 2021 - Calabrese",
-   "brand": "Giuseppe Calabrese",
    "why": "produttore diverso"
   },
   {
@@ -1373,18 +1338,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "bernabei",
-   "wine": "b267",
-   "title": "Merlot Venica 2022",
-   "brand": "Venica",
-   "why": "denominazione diversa"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b095",
-   "title": "Cirò Rosato 'Le Formelle' Caparra & Siciliani 2023",
-   "brand": "Caparra & Siciliani",
-   "why": "colore diverso"
+   "shop": "tannico",
+   "wine": "b087",
+   "title": "Terre di Cosenza DOC \"Pollino\" 2021 - Calabrese",
+   "brand": "Giuseppe Calabrese",
+   "why": "produttore diverso"
   },
   {
    "shop": "signorvino",
@@ -1392,6 +1350,13 @@
    "title": "Gattinara",
    "brand": "Signorvino",
    "why": "produttore diverso"
+  },
+  {
+   "shop": "bernabei",
+   "wine": "b267",
+   "title": "Merlot Venica 2022",
+   "brand": "Venica",
+   "why": "denominazione diversa"
   },
   {
    "shop": "vinocom",
@@ -1401,6 +1366,13 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "callmewine",
+   "wine": "b088",
+   "title": "Cirò Bianco L'Arciglione - Cataldo Calabretta 2025",
+   "brand": "Calabretta Cataldo",
+   "why": "parole in più: arciglione"
+  },
+  {
    "shop": "tannico",
    "wine": "b087",
    "title": "Terre di Cosenza DOC \"Pollino\" 2021 - Calabrese",
@@ -1408,18 +1380,18 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "callmewine",
-   "wine": "b103",
-   "title": "Falanghina 'Janare Anima Lavica' La Guardiense 2025",
-   "brand": "La Guardiense",
-   "why": "denominazione diversa"
-  },
-  {
    "shop": "signorvino",
    "wine": "b581",
    "title": "Gattinara",
    "brand": "Signorvino",
    "why": "produttore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b168",
+   "title": "\"Piano di Montevergine\" Taurasi Riserva DOCG 2018",
+   "brand": "Feudi di San Gregorio",
+   "why": "la pagina aggiunge riserva"
   },
   {
    "shop": "bernabei",
@@ -1436,13 +1408,6 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "callmewine",
-   "wine": "b105",
-   "title": "Lacryma Christi Bianco 'Munazei' Casa Setaro 2025",
-   "brand": "Casa Setaro",
-   "why": "parole in più: munazei"
-  },
-  {
    "shop": "signorvino",
    "wine": "b581",
    "title": "Gattinara Riserva",
@@ -1457,18 +1422,18 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "vinocom",
-   "wine": "b158",
-   "title": "Fiano di Avellino DOCG Radici Mastroberardino 2025 0,75 ℓ",
-   "brand": "",
-   "why": "parole in più: radici"
-  },
-  {
    "shop": "bernabei",
    "wine": "b267",
    "title": "Cabernet Franc Venica 2023",
    "brand": "Venica",
    "why": "denominazione diversa"
+  },
+  {
+   "shop": "vinocom",
+   "wine": "b158",
+   "title": "Fiano di Avellino DOCG Radici Mastroberardino 2025 0,75 ℓ",
+   "brand": "",
+   "why": "parole in più: radici"
   },
   {
    "shop": "tannico",
@@ -1478,13 +1443,6 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "callmewine",
-   "wine": "b105",
-   "title": "Lacryma Christi Rosso 'Munazei' Casa Setaro 2025",
-   "brand": "Casa Setaro",
-   "why": "colore diverso"
-  },
-  {
    "shop": "signorvino",
    "wine": "b602",
    "title": "Barbaresco",
@@ -1492,18 +1450,18 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "callmewine",
+   "wine": "b088",
+   "title": "Cirò Rosato L'Arciglione - Cataldo Calabretta 2025",
+   "brand": "Calabretta Cataldo",
+   "why": "colore diverso"
+  },
+  {
    "shop": "wineshop",
    "wine": "b581",
    "title": "Gattinara Anzivino 2021",
    "brand": "",
    "why": "produttore diverso"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b105",
-   "title": "Lacryma Christi Rosato 'Munazei' Casa Setaro 2025",
-   "brand": "Casa Setaro",
-   "why": "colore diverso"
   },
   {
    "shop": "vinocom",
@@ -1527,6 +1485,13 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "callmewine",
+   "wine": "b088",
+   "title": "Cirò Rosso Clas. Sup. Riserva L'Arciglione - Cataldo Calabretta 2019",
+   "brand": "Calabretta Cataldo",
+   "why": "la pagina aggiunge riserva"
+  },
+  {
    "shop": "bernabei",
    "wine": "b270",
    "title": "Pinot Grigio Gris Lis Neris 2022",
@@ -1541,38 +1506,10 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b203",
-   "title": "\"Tenuta Monteveglio\" Pignoletto Colli Bolognesi DOCG",
-   "brand": "Cleto Chiarli",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b109",
-   "title": "Asprinio di Aversa 'Vite Maritata' I Borboni 2025",
-   "brand": "I Borboni",
-   "why": "parole in più: vite maritata"
-  },
-  {
    "shop": "signorvino",
    "wine": "b602",
    "title": "Barbaresco Gallina",
    "brand": "Signorvino",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b220",
-   "title": "\"Tenuta Monteveglio\" Pignoletto Colli Bolognesi DOCG",
-   "brand": "Cleto Chiarli",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "tannico",
-   "wine": "b096",
-   "title": "Terre di Cosenza DOC \"Pollino\" 2021 - Calabrese",
-   "brand": "Giuseppe Calabrese",
    "why": "produttore diverso"
   },
   {
@@ -1590,17 +1527,24 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "callmewine",
-   "wine": "b110",
-   "title": "Piedirosso Campi Flegrei 'Sette Vulcani' Salvatore Martusciello 2024",
-   "brand": "Salvatore Martusciello",
-   "why": "produttore diverso"
-  },
-  {
    "shop": "signorvino",
    "wine": "b627",
    "title": "Salento Primitivo Torcicoda",
    "brand": "Signorvino",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "tannico",
+   "wine": "b096",
+   "title": "Terre di Cosenza DOC \"Pollino\" 2021 - Calabrese",
+   "brand": "Giuseppe Calabrese",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b203",
+   "title": "\"Tenuta Monteveglio\" Pignoletto Colli Bolognesi DOCG",
+   "brand": "Cleto Chiarli",
    "why": "produttore diverso"
   },
   {
@@ -1611,25 +1555,18 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "bernabei",
-   "wine": "b276",
-   "title": "Chardonnay Primosic 2023",
-   "brand": "Primosic",
-   "why": "denominazione diversa"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b222",
-   "title": "\"Re Famoso\" Bianco IGT Ravenna 2025",
-   "brand": "Trer&egrave;",
-   "why": "produttore diverso"
-  },
-  {
    "shop": "tannico",
    "wine": "b109",
    "title": "Aversa Asprinio DOC \"Vite Maritata\" 2025 - I Borboni",
    "brand": "I Borboni",
    "why": "parole in più: vite maritata"
+  },
+  {
+   "shop": "bernabei",
+   "wine": "b276",
+   "title": "Chardonnay Primosic 2023",
+   "brand": "Primosic",
+   "why": "denominazione diversa"
   },
   {
    "shop": "signorvino",
@@ -1639,11 +1576,18 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "tannico",
-   "wine": "b109",
-   "title": "Aversa Asprinio DOC \"Vite Maritata\" 2025 - I Borboni",
-   "brand": "I Borboni",
-   "why": "parole in più: vite maritata"
+   "shop": "svinando",
+   "wine": "b220",
+   "title": "\"Tenuta Monteveglio\" Pignoletto Colli Bolognesi DOCG",
+   "brand": "Cleto Chiarli",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b095",
+   "title": "Cirò Rosso Classico 'Solagi' Caparra & Siciliani 2022",
+   "brand": "Caparra & Siciliani",
+   "why": "la pagina aggiunge classico"
   },
   {
    "shop": "bernabei",
@@ -1653,17 +1597,24 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "callmewine",
-   "wine": "b114",
-   "title": "Fiano 'Pietraincatenata' Luigi Maffini 2023",
-   "brand": "Maffini Luigi",
-   "why": "denominazione diversa"
+   "shop": "tannico",
+   "wine": "b109",
+   "title": "Aversa Asprinio DOC \"Vite Maritata\" 2025 - I Borboni",
+   "brand": "I Borboni",
+   "why": "parole in più: vite maritata"
   },
   {
    "shop": "signorvino",
    "wine": "b645",
    "title": "Salento Calafuria Pink X Pantone",
    "brand": "Signorvino",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b222",
+   "title": "\"Re Famoso\" Bianco IGT Ravenna 2025",
+   "brand": "Trer&egrave;",
    "why": "produttore diverso"
   },
   {
@@ -1674,18 +1625,18 @@
    "why": "denominazione diversa"
   },
   {
+   "shop": "callmewine",
+   "wine": "b095",
+   "title": "Cirò Rosato 'Le Formelle' Caparra & Siciliani 2023",
+   "brand": "Caparra & Siciliani",
+   "why": "colore diverso"
+  },
+  {
    "shop": "vinocom",
    "wine": "b172",
    "title": "Barbera d'Alba Superiore DOC Giacomo Fenocchio 2023 0,75 ℓ",
    "brand": "",
    "why": "produttore diverso"
-  },
-  {
-   "shop": "tannico",
-   "wine": "b112",
-   "title": "Greco di Tufo DOCG \"Cutizzi\" Riserva 2024 - Feudi di San Gregorio",
-   "brand": "Feudi di San Gregorio",
-   "why": "la pagina aggiunge riserva"
   },
   {
    "shop": "signorvino",
@@ -1695,6 +1646,13 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "tannico",
+   "wine": "b112",
+   "title": "Greco di Tufo DOCG \"Cutizzi\" Riserva 2024 - Feudi di San Gregorio",
+   "brand": "Feudi di San Gregorio",
+   "why": "la pagina aggiunge riserva"
+  },
+  {
    "shop": "wineshop",
    "wine": "b602",
    "title": "Barbaresco Basarin Riserva Punset 2017",
@@ -1702,25 +1660,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "bernabei",
-   "wine": "b278",
-   "title": "Schioppettino Vini Orsone Bastianich 2023",
-   "brand": "Bastianich",
+   "shop": "callmewine",
+   "wine": "b103",
+   "title": "Falanghina 'Janare Anima Lavica' La Guardiense 2025",
+   "brand": "La Guardiense",
    "why": "denominazione diversa"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b230",
-   "title": "\"Vigna del Cristo\" Lambrusco di Sorbara DOC 2025",
-   "brand": "Cavicchioli",
-   "why": "parole in più: cristo"
-  },
-  {
-   "shop": "vinocom",
-   "wine": "b174",
-   "title": "Lambrusco di Sorbara DOC Rosato Radice Paltrinieri 2025 0,75 ℓ",
-   "brand": "",
-   "why": "colore diverso (rosato)"
   },
   {
    "shop": "tannico",
@@ -1728,6 +1672,13 @@
    "title": "Greco di Tufo DOCG \"Cutizzi\" Riserva 2024 - Feudi di San Gregorio",
    "brand": "Feudi di San Gregorio",
    "why": "la pagina aggiunge riserva"
+  },
+  {
+   "shop": "vinocom",
+   "wine": "b174",
+   "title": "Lambrusco di Sorbara DOC Rosato Radice Paltrinieri 2025 0,75 ℓ",
+   "brand": "",
+   "why": "colore diverso (rosato)"
   },
   {
    "shop": "signorvino",
@@ -1738,17 +1689,10 @@
   },
   {
    "shop": "bernabei",
-   "wine": "b280",
-   "title": "Friulano Toros 2025",
-   "brand": "Toros",
+   "wine": "b278",
+   "title": "Schioppettino Vini Orsone Bastianich 2023",
+   "brand": "Bastianich",
    "why": "denominazione diversa"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b118",
-   "title": "Falanghina del Sannio 'Janare Senete' La Guardiense 2025",
-   "brand": "La Guardiense",
-   "why": "parole in più: guardiense"
   },
   {
    "shop": "vinocom",
@@ -1758,11 +1702,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b241",
-   "title": "Malvasia Collio DOC 2025",
-   "brand": "Muzic",
-   "why": "denominazione diversa"
+   "shop": "callmewine",
+   "wine": "b105",
+   "title": "Lacryma Christi Bianco 'Munazei' Casa Setaro 2025",
+   "brand": "Casa Setaro",
+   "why": "parole in più: munazei"
   },
   {
    "shop": "tannico",
@@ -1770,6 +1714,13 @@
    "title": "Greco di Tufo DOCG \"Cutizzi\" Riserva 2024 Magnum - Feudi di San Gregorio (astuccio)",
    "brand": "Feudi di San Gregorio",
    "why": "formato o confezione diversa"
+  },
+  {
+   "shop": "bernabei",
+   "wine": "b280",
+   "title": "Friulano Toros 2025",
+   "brand": "Toros",
+   "why": "denominazione diversa"
   },
   {
    "shop": "signorvino",
@@ -1780,10 +1731,24 @@
   },
   {
    "shop": "svinando",
-   "wine": "b241",
-   "title": "Chardonnay Collio DOC 2025",
-   "brand": "Muzic",
-   "why": "denominazione diversa"
+   "wine": "b230",
+   "title": "\"Vigna del Cristo\" Lambrusco di Sorbara DOC 2025",
+   "brand": "Cavicchioli",
+   "why": "parole in più: cristo"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b105",
+   "title": "Lacryma Christi Rosso 'Munazei' Casa Setaro 2025",
+   "brand": "Casa Setaro",
+   "why": "colore diverso"
+  },
+  {
+   "shop": "signorvino",
+   "wine": "b735",
+   "title": "Etna Rosso Sul Vulcano",
+   "brand": "Signorvino",
+   "why": "produttore diverso"
   },
   {
    "shop": "bernabei",
@@ -1793,18 +1758,11 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "callmewine",
-   "wine": "b128",
-   "title": "Fiano Pietracupa 2024",
-   "brand": "Pietracupa",
+   "shop": "svinando",
+   "wine": "b241",
+   "title": "Malvasia Collio DOC 2025",
+   "brand": "Muzic",
    "why": "denominazione diversa"
-  },
-  {
-   "shop": "signorvino",
-   "wine": "b735",
-   "title": "Etna Rosso Sul Vulcano",
-   "brand": "Signorvino",
-   "why": "produttore diverso"
   },
   {
    "shop": "bernabei",
@@ -1821,20 +1779,6 @@
    "why": "la pagina aggiunge riserva"
   },
   {
-   "shop": "svinando",
-   "wine": "b241",
-   "title": "Friulano \"Valeris\" Collio DOC 2025",
-   "brand": "Muzic",
-   "why": "denominazione diversa"
-  },
-  {
-   "shop": "bernabei",
-   "wine": "b281",
-   "title": "Chardonnay Livio Felluga 2025",
-   "brand": "Livio Felluga",
-   "why": "denominazione diversa"
-  },
-  {
    "shop": "signorvino",
    "wine": "b746",
    "title": "Etna Rosso Passorosso",
@@ -1843,9 +1787,16 @@
   },
   {
    "shop": "callmewine",
-   "wine": "b134",
-   "title": "Aglianico 'Manent' Terre Stregate 2023",
-   "brand": "Terre Stregate",
+   "wine": "b105",
+   "title": "Lacryma Christi Rosato 'Munazei' Casa Setaro 2025",
+   "brand": "Casa Setaro",
+   "why": "colore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b241",
+   "title": "Chardonnay Collio DOC 2025",
+   "brand": "Muzic",
    "why": "denominazione diversa"
   },
   {
@@ -1856,18 +1807,25 @@
    "why": "denominazione diversa"
   },
   {
+   "shop": "bernabei",
+   "wine": "b281",
+   "title": "Chardonnay Livio Felluga 2025",
+   "brand": "Livio Felluga",
+   "why": "denominazione diversa"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b109",
+   "title": "Asprinio di Aversa 'Vite Maritata' I Borboni 2025",
+   "brand": "I Borboni",
+   "why": "parole in più: vite maritata"
+  },
+  {
    "shop": "tannico",
    "wine": "b116",
    "title": "Lacryma Christi del Vesuvio Rosso DOC \"Gelsonero\" 2023 - Villa Dora",
    "brand": "Villa Dora",
    "why": "parole in più: gelsonero"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b247",
-   "title": "\"Villa Locatelli\" Merlot Friuli Isonzo DOC 2024",
-   "brand": "Angoris",
-   "why": "denominazione o vitigno diverso: merlot"
   },
   {
    "shop": "signorvino",
@@ -1884,10 +1842,10 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "bernabei",
-   "wine": "b281",
-   "title": "Ribolla Gialla Livio Felluga 2025",
-   "brand": "Livio Felluga",
+   "shop": "svinando",
+   "wine": "b241",
+   "title": "Friulano \"Valeris\" Collio DOC 2025",
+   "brand": "Muzic",
    "why": "denominazione diversa"
   },
   {
@@ -1898,18 +1856,25 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "bernabei",
+   "wine": "b281",
+   "title": "Ribolla Gialla Livio Felluga 2025",
+   "brand": "Livio Felluga",
+   "why": "denominazione diversa"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b110",
+   "title": "Piedirosso Campi Flegrei 'Sette Vulcani' Salvatore Martusciello 2024",
+   "brand": "Salvatore Martusciello",
+   "why": "produttore diverso"
+  },
+  {
    "shop": "tannico",
    "wine": "b116",
    "title": "Lacryma Christi del Vesuvio Rosso DOC \"Gelsonero\" 2023 - Villa Dora",
    "brand": "Villa Dora",
    "why": "parole in più: gelsonero"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b247",
-   "title": "Friulano \"Villa Locatelli\" DOC Friuli Isonzo 2024",
-   "brand": "Angoris",
-   "why": "denominazione o vitigno diverso: friulano"
   },
   {
    "shop": "signorvino",
@@ -1919,11 +1884,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "callmewine",
-   "wine": "b139",
-   "title": "Taurasi Riserva 'Piano di Montevergine' Feudi di San Gregorio 2018",
-   "brand": "Feudi di San Gregorio",
-   "why": "la pagina aggiunge riserva"
+   "shop": "svinando",
+   "wine": "b247",
+   "title": "\"Villa Locatelli\" Merlot Friuli Isonzo DOC 2024",
+   "brand": "Angoris",
+   "why": "denominazione o vitigno diverso: merlot"
   },
   {
    "shop": "bernabei",
@@ -1940,13 +1905,6 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b247",
-   "title": "Sauvignon \"Villa Locatelli\" DOC Friuli Isonzo 2024",
-   "brand": "Angoris",
-   "why": "denominazione o vitigno diverso: sauvignon"
-  },
-  {
    "shop": "tannico",
    "wine": "b116",
    "title": "Lacryma Christi del Vesuvio Rosso DOC \"Gelsonero\" 2021 - Villa Dora",
@@ -1961,11 +1919,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "callmewine",
-   "wine": "b140",
-   "title": "Campi Taurasini Rosso 'Santo Stefano' Tenuta Cavalier Pepe 2020",
-   "brand": "Tenuta Cavalier Pepe",
-   "why": "produttore diverso"
+   "shop": "svinando",
+   "wine": "b247",
+   "title": "Friulano \"Villa Locatelli\" DOC Friuli Isonzo 2024",
+   "brand": "Angoris",
+   "why": "denominazione o vitigno diverso: friulano"
   },
   {
    "shop": "bernabei",
@@ -1982,13 +1940,6 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b248",
-   "title": "\"Santarosa\" Pinot Bianco Collio DOC 2023",
-   "brand": "Castello di Spessa",
-   "why": "parole in più: santarosa"
-  },
-  {
    "shop": "signorvino",
    "wine": "b797",
    "title": "Marsala Superiore Oro Vigna La Miccia",
@@ -1996,18 +1947,18 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "svinando",
+   "wine": "b247",
+   "title": "Sauvignon \"Villa Locatelli\" DOC Friuli Isonzo 2024",
+   "brand": "Angoris",
+   "why": "denominazione o vitigno diverso: sauvignon"
+  },
+  {
    "shop": "vinocom",
    "wine": "b230",
    "title": "Lambrusco di Modena DOC Abboccato 1928 Cavicchioli 0,75 ℓ",
    "brand": "",
    "why": "denominazione diversa"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b248",
-   "title": "\"Casanova\" Pinot Nero Collio DOC 2023",
-   "brand": "Castello di Spessa",
-   "why": "denominazione o vitigno diverso: nero"
   },
   {
    "shop": "bernabei",
@@ -2024,6 +1975,13 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "bernabei",
+   "wine": "b296",
+   "title": "Friulano Feudi Di Romans 2025",
+   "brand": "Feudi di Romans",
+   "why": "denominazione diversa"
+  },
+  {
    "shop": "wineshop",
    "wine": "b726",
    "title": "Cagnulari Cherchi 2022",
@@ -2031,11 +1989,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "callmewine",
-   "wine": "b146",
-   "title": "Fiano 'Pian di Stio' San Salvatore 2025",
-   "brand": "San Salvatore",
-   "why": "produttore diverso"
+   "shop": "svinando",
+   "wine": "b248",
+   "title": "\"Santarosa\" Pinot Bianco Collio DOC 2023",
+   "brand": "Castello di Spessa",
+   "why": "parole in più: santarosa"
   },
   {
    "shop": "vinocom",
@@ -2043,20 +2001,6 @@
    "title": "Lambrusco Grasparossa di Castelvetro DOC Amabile 1928 Cavicchioli 0...",
    "brand": "",
    "why": "la pagina aggiunge amabile"
-  },
-  {
-   "shop": "svinando",
-   "wine": "b250",
-   "title": "Traminer Aromatico Friuli Aquileia DOC 2024",
-   "brand": "Ca' Bolani",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "bernabei",
-   "wine": "b296",
-   "title": "Friulano Feudi Di Romans 2025",
-   "brand": "Feudi di Romans",
-   "why": "denominazione diversa"
   },
   {
    "shop": "signorvino",
@@ -2067,10 +2011,24 @@
   },
   {
    "shop": "callmewine",
-   "wine": "b155",
-   "title": "Falanghina del Sannio 'Diana' Ocone 2025",
-   "brand": "Ocone",
-   "why": "parole in più: diana"
+   "wine": "b114",
+   "title": "Fiano 'Pietraincatenata' Luigi Maffini 2023",
+   "brand": "Maffini Luigi",
+   "why": "denominazione diversa"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b248",
+   "title": "\"Casanova\" Pinot Nero Collio DOC 2023",
+   "brand": "Castello di Spessa",
+   "why": "denominazione o vitigno diverso: nero"
+  },
+  {
+   "shop": "vinocom",
+   "wine": "b233",
+   "title": "Colli di Scandiano e Canossa DOP Spumante Brut Spergola Cadelvento ...",
+   "brand": "",
+   "why": "produttore diverso"
   },
   {
    "shop": "bernabei",
@@ -2087,10 +2045,10 @@
    "why": "parole in più: cecerale"
   },
   {
-   "shop": "vinocom",
-   "wine": "b233",
-   "title": "Colli di Scandiano e Canossa DOP Spumante Brut Spergola Cadelvento ...",
-   "brand": "",
+   "shop": "svinando",
+   "wine": "b250",
+   "title": "Traminer Aromatico Friuli Aquileia DOC 2024",
+   "brand": "Ca' Bolani",
    "why": "produttore diverso"
   },
   {
@@ -2099,13 +2057,6 @@
    "title": "Schioppettino Vini Orsone Bastianich 2023",
    "brand": "Bastianich",
    "why": "produttore diverso"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b155",
-   "title": "Falanghina del Sannio 'Vigna del Monaco' Ocone 2021",
-   "brand": "Ocone",
-   "why": "parole in più: monaco"
   },
   {
    "shop": "vinocom",
@@ -2122,13 +2073,6 @@
    "why": "parole in più: cecerale"
   },
   {
-   "shop": "svinando",
-   "wine": "b253",
-   "title": "\"Villa Locatelli\" Cabernet Franc Friuli Isonzo DOC 2024",
-   "brand": "Angoris",
-   "why": "produttore diverso"
-  },
-  {
    "shop": "signorvino",
    "wine": "b888",
    "title": "Montecucco Rosso Rigoleto Bio",
@@ -2141,6 +2085,13 @@
    "title": "Vino Nobile di Montepulciano Poliziano 2020",
    "brand": "",
    "why": "denominazione diversa"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b118",
+   "title": "Falanghina del Sannio 'Janare Senete' La Guardiense 2025",
+   "brand": "La Guardiense",
+   "why": "parole in più: guardiense"
   },
   {
    "shop": "bernabei",
@@ -2178,11 +2129,11 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "callmewine",
-   "wine": "b160",
-   "title": "Lacryma Christi Bianco '5 Viti' Bio Sorrentino 2023",
-   "brand": "Sorrentino Vini",
-   "why": "parole in più: 5 viti"
+   "shop": "svinando",
+   "wine": "b253",
+   "title": "\"Villa Locatelli\" Cabernet Franc Friuli Isonzo DOC 2024",
+   "brand": "Angoris",
+   "why": "produttore diverso"
   },
   {
    "shop": "vinocom",
@@ -2199,13 +2150,6 @@
    "why": "manca il nome etichetta: aquileia"
   },
   {
-   "shop": "svinando",
-   "wine": "b267",
-   "title": "\"P&egrave;tris\" Malvasia Collio DOC 2024",
-   "brand": "Venica & Venica",
-   "why": "confezione con più vini"
-  },
-  {
    "shop": "signorvino",
    "wine": "b931",
    "title": "Terre Siciliane Pignatello Rosso Bio",
@@ -2214,17 +2158,10 @@
   },
   {
    "shop": "callmewine",
-   "wine": "b160",
-   "title": "Vesuvio Bianco Sorrentino 2022",
-   "brand": "Sorrentino Vini",
+   "wine": "b128",
+   "title": "Fiano Pietracupa 2024",
+   "brand": "Pietracupa",
    "why": "denominazione diversa"
-  },
-  {
-   "shop": "vinocom",
-   "wine": "b239",
-   "title": "Friuli Colli Orientali DOCG Picolit Torre Rosazza 2019 500 ㎖",
-   "brand": "",
-   "why": "parole in più: picolit 500"
   },
   {
    "shop": "bernabei",
@@ -2234,11 +2171,11 @@
    "why": "manca il nome etichetta: aquileia"
   },
   {
-   "shop": "svinando",
-   "wine": "b267",
-   "title": "\"L'Adelchi\" Ribolla Gialla Collio DOC 2024",
-   "brand": "Venica & Venica",
-   "why": "denominazione diversa"
+   "shop": "vinocom",
+   "wine": "b239",
+   "title": "Friuli Colli Orientali DOCG Picolit Torre Rosazza 2019 500 ㎖",
+   "brand": "",
+   "why": "parole in più: picolit 500"
   },
   {
    "shop": "signorvino",
@@ -2248,25 +2185,25 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "svinando",
+   "wine": "b267",
+   "title": "\"P&egrave;tris\" Malvasia Collio DOC 2024",
+   "brand": "Venica & Venica",
+   "why": "confezione con più vini"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b134",
+   "title": "Aglianico 'Manent' Terre Stregate 2023",
+   "brand": "Terre Stregate",
+   "why": "denominazione diversa"
+  },
+  {
    "shop": "bernabei",
    "wine": "b306",
    "title": "Traminer Aromatico Ca' Bolani 2025",
    "brand": "Ca' Bolani",
    "why": "manca il nome etichetta: aquileia"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b160",
-   "title": "Lacryma Christi Rosso '5 Viti' Sorrentino 2023",
-   "brand": "Sorrentino Vini",
-   "why": "colore diverso"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b162",
-   "title": "Piedirosso Campi Flegrei 'Sette Vulcani' Salvatore Martusciello 2024",
-   "brand": "Salvatore Martusciello",
-   "why": "produttore diverso"
   },
   {
    "shop": "vinocom",
@@ -2283,13 +2220,6 @@
    "why": "formato o confezione diversa"
   },
   {
-   "shop": "svinando",
-   "wine": "b267",
-   "title": "\"Ronco delle Cime\" Friulano Collio DOC 2024",
-   "brand": "Venica & Venica",
-   "why": "denominazione diversa"
-  },
-  {
    "shop": "signorvino",
    "wine": "b931",
    "title": "Terre Siciliane Magma Rosso Bio",
@@ -2304,18 +2234,18 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "svinando",
+   "wine": "b267",
+   "title": "\"L'Adelchi\" Ribolla Gialla Collio DOC 2024",
+   "brand": "Venica & Venica",
+   "why": "denominazione diversa"
+  },
+  {
    "shop": "bernabei",
    "wine": "b308",
    "title": "Cabernet Franc La Tunella 2024",
    "brand": "La Tunella",
    "why": "denominazione diversa"
-  },
-  {
-   "shop": "vinocom",
-   "wine": "b244",
-   "title": "Friuli Colli Orientali DOC Schioppettino di Prepotto Vigna Petrussa...",
-   "brand": "",
-   "why": "parole in più: prepotto"
   },
   {
    "shop": "tannico",
@@ -2325,11 +2255,11 @@
    "why": "formato o confezione diversa"
   },
   {
-   "shop": "svinando",
-   "wine": "b273",
-   "title": "\"Vinnae\" Ribolla Gialla Venezia Giulia IGT 2025",
-   "brand": "Jermann",
-   "why": "parole in più: vinnae"
+   "shop": "vinocom",
+   "wine": "b244",
+   "title": "Friuli Colli Orientali DOC Schioppettino di Prepotto Vigna Petrussa...",
+   "brand": "",
+   "why": "parole in più: prepotto"
   },
   {
    "shop": "signorvino",
@@ -2346,18 +2276,18 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "bernabei",
-   "wine": "b313",
-   "title": "Cesanese Silene Damiano Ciolli 2025",
-   "brand": "Damiano Ciolli",
-   "why": "la pagina non dice superiore"
+   "shop": "svinando",
+   "wine": "b267",
+   "title": "\"Ronco delle Cime\" Friulano Collio DOC 2024",
+   "brand": "Venica & Venica",
+   "why": "denominazione diversa"
   },
   {
    "shop": "callmewine",
-   "wine": "b165",
-   "title": "Aglianico del Taburno 'Apollo' Ocone 2022",
-   "brand": "Ocone",
-   "why": "produttore diverso"
+   "wine": "b139",
+   "title": "Taurasi Riserva 'Piano di Montevergine' Feudi di San Gregorio 2018",
+   "brand": "Feudi di San Gregorio",
+   "why": "la pagina aggiunge riserva"
   },
   {
    "shop": "vinocom",
@@ -2374,6 +2304,13 @@
    "why": "la pagina aggiunge riserva"
   },
   {
+   "shop": "bernabei",
+   "wine": "b313",
+   "title": "Cesanese Silene Damiano Ciolli 2025",
+   "brand": "Damiano Ciolli",
+   "why": "la pagina non dice superiore"
+  },
+  {
    "shop": "signorvino",
    "wine": "b993",
    "title": "Lugana Riserva Molceo",
@@ -2381,11 +2318,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "callmewine",
-   "wine": "b165",
-   "title": "Aglianico del Taburno 'Vigna Pezza La Corte' Ocone 2015",
-   "brand": "Ocone",
-   "why": "produttore diverso"
+   "shop": "svinando",
+   "wine": "b273",
+   "title": "\"Vinnae\" Ribolla Gialla Venezia Giulia IGT 2025",
+   "brand": "Jermann",
+   "why": "parole in più: vinnae"
   },
   {
    "shop": "vinocom",
@@ -2402,6 +2339,13 @@
    "why": "denominazione diversa"
   },
   {
+   "shop": "callmewine",
+   "wine": "b140",
+   "title": "Campi Taurasini Rosso 'Santo Stefano' Tenuta Cavalier Pepe 2020",
+   "brand": "Tenuta Cavalier Pepe",
+   "why": "produttore diverso"
+  },
+  {
    "shop": "tannico",
    "wine": "b140",
    "title": "Irpinia Campi Taurasini Rosso DOC \"Satyricon\" 2022 - Luigi Tecce",
@@ -2416,25 +2360,11 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b281",
-   "title": "Pinot Grigio Friuli Colli Orientali DOC 2024",
-   "brand": "Livio Felluga",
-   "why": "denominazione diversa"
-  },
-  {
    "shop": "wineshop",
    "wine": "b841",
    "title": "Grappa Chianti Classico Dievole",
    "brand": "",
    "why": "la pagina aggiunge grappa"
-  },
-  {
-   "shop": "tannico",
-   "wine": "b140",
-   "title": "Irpinia Campi Taurasini Rosso DOC \"Satyricon\" 2022 - Luigi Tecce",
-   "brand": "Luigi Tecce",
-   "why": "parole in più: satyricon"
   },
   {
    "shop": "vinocom",
@@ -2444,17 +2374,31 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b285",
-   "title": "Pinot Grigio \"Villa Locatelli\" DOC Friuli Isonzo 2025",
-   "brand": "Angoris",
-   "why": "parole in più: villa locatelli"
+   "shop": "tannico",
+   "wine": "b140",
+   "title": "Irpinia Campi Taurasini Rosso DOC \"Satyricon\" 2022 - Luigi Tecce",
+   "brand": "Luigi Tecce",
+   "why": "parole in più: satyricon"
   },
   {
    "shop": "signorvino",
    "wine": "b998",
    "title": "Prosecco Asolo Superiore Extra Dry",
    "brand": "Signorvino",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b281",
+   "title": "Pinot Grigio Friuli Colli Orientali DOC 2024",
+   "brand": "Livio Felluga",
+   "why": "denominazione diversa"
+  },
+  {
+   "shop": "vinocom",
+   "wine": "b253",
+   "title": "Friuli Colli Orientali DOC Cabernet Franc La Roncaia 2022 0,75 ℓ",
+   "brand": "",
    "why": "produttore diverso"
   },
   {
@@ -2465,20 +2409,6 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "vinocom",
-   "wine": "b253",
-   "title": "Friuli Colli Orientali DOC Cabernet Franc La Roncaia 2022 0,75 ℓ",
-   "brand": "",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "callmewine",
-   "wine": "b169",
-   "title": "Lambrusco di Sorbara 'Leclisse' Magnum Paltrinieri 2024",
-   "brand": "Paltrinieri",
-   "why": "formato o confezione diversa"
-  },
-  {
    "shop": "tannico",
    "wine": "b140",
    "title": "Irpinia Campi Taurasini DOC \"Ion\" 2020 - Stefania Barbot",
@@ -2486,18 +2416,25 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b285",
-   "title": "Pinot Grigio Collio DOC \"Locatelli\" 2024",
-   "brand": "Angoris",
-   "why": "denominazione diversa"
-  },
-  {
    "shop": "signorvino",
    "wine": "b1001",
    "title": "Recioto Classico della Valpolicella Giovanni Allegrini",
    "brand": "Signorvino",
    "why": "la pagina aggiunge recioto"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b146",
+   "title": "Fiano 'Pian di Stio' San Salvatore 2025",
+   "brand": "San Salvatore",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "svinando",
+   "wine": "b285",
+   "title": "Pinot Grigio \"Villa Locatelli\" DOC Friuli Isonzo 2025",
+   "brand": "Angoris",
+   "why": "parole in più: villa locatelli"
   },
   {
    "shop": "vinocom",
@@ -2514,6 +2451,13 @@
    "why": "denominazione diversa"
   },
   {
+   "shop": "callmewine",
+   "wine": "b155",
+   "title": "Falanghina del Sannio 'Diana' Ocone 2025",
+   "brand": "Ocone",
+   "why": "parole in più: diana"
+  },
+  {
    "shop": "signorvino",
    "wine": "b1007",
    "title": "Soave Classico Otto Bio",
@@ -2523,7 +2467,7 @@
   {
    "shop": "svinando",
    "wine": "b285",
-   "title": "\"Villa Locatelli\" Merlot Friuli Isonzo DOC 2024",
+   "title": "Pinot Grigio Collio DOC \"Locatelli\" 2024",
    "brand": "Angoris",
    "why": "denominazione diversa"
   },
@@ -2535,13 +2479,6 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "bernabei",
-   "wine": "b321",
-   "title": "Petit Manseng Passito Terenzi 2023 50cl ",
-   "brand": "Terenzi",
-   "why": "formato o confezione diversa"
-  },
-  {
    "shop": "signorvino",
    "wine": "b1014",
    "title": "Monti Lessini Durello Spumante Brut",
@@ -2549,11 +2486,18 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b299",
-   "title": "Chardonnay Collio DOC 2024",
-   "brand": "Branko",
-   "why": "denominazione diversa"
+   "shop": "bernabei",
+   "wine": "b321",
+   "title": "Petit Manseng Passito Terenzi 2023 50cl ",
+   "brand": "Terenzi",
+   "why": "formato o confezione diversa"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b155",
+   "title": "Falanghina del Sannio 'Vigna del Monaco' Ocone 2021",
+   "brand": "Ocone",
+   "why": "parole in più: monaco"
   },
   {
    "shop": "wineshop",
@@ -2563,10 +2507,24 @@
    "why": "parole in più: macchioni"
   },
   {
+   "shop": "svinando",
+   "wine": "b285",
+   "title": "\"Villa Locatelli\" Merlot Friuli Isonzo DOC 2024",
+   "brand": "Angoris",
+   "why": "denominazione diversa"
+  },
+  {
    "shop": "vinocom",
    "wine": "b263",
    "title": "Friuli Colli Orientali DOC Verduzzo di Cialla Ronchi di Cialla 2020...",
    "brand": "",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "signorvino",
+   "wine": "b1014",
+   "title": "Monti Lessini Durello Spumante Extra Brut",
+   "brand": "Signorvino",
    "why": "produttore diverso"
   },
   {
@@ -2577,20 +2535,6 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "svinando",
-   "wine": "b299",
-   "title": "Sauvignon Blanc Collio DOC 2024",
-   "brand": "Branko",
-   "why": "denominazione diversa"
-  },
-  {
-   "shop": "signorvino",
-   "wine": "b1014",
-   "title": "Monti Lessini Durello Spumante Extra Brut",
-   "brand": "Signorvino",
-   "why": "produttore diverso"
-  },
-  {
    "shop": "wineshop",
    "wine": "b908",
    "title": "Marzemino Letrari 2018",
@@ -2598,10 +2542,17 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "callmewine",
-   "wine": "b172",
-   "title": "Barbera d'Alba Superiore Giacomo Brezza 2022",
-   "brand": "Brezza Giacomo",
+   "shop": "svinando",
+   "wine": "b299",
+   "title": "Chardonnay Collio DOC 2024",
+   "brand": "Branko",
+   "why": "denominazione diversa"
+  },
+  {
+   "shop": "vinocom",
+   "wine": "b265",
+   "title": "Friuli DOC Pinot Grigio Ramato Gossip Di Lenardo 2024 0,75 ℓ",
+   "brand": "",
    "why": "produttore diverso"
   },
   {
@@ -2609,13 +2560,6 @@
    "wine": "b325",
    "title": "Hernicus Cesanese Del Piglio Coletti Conti 2025",
    "brand": "Coletti Conti",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "vinocom",
-   "wine": "b265",
-   "title": "Friuli DOC Pinot Grigio Ramato Gossip Di Lenardo 2024 0,75 ℓ",
-   "brand": "",
    "why": "produttore diverso"
   },
   {
@@ -2634,16 +2578,16 @@
   },
   {
    "shop": "svinando",
-   "wine": "b301",
-   "title": "\"Afix\" Riesling Venezia Giulia IGT 2024",
-   "brand": "Jermann",
-   "why": "denominazione o vitigno diverso: riesling"
+   "wine": "b299",
+   "title": "Sauvignon Blanc Collio DOC 2024",
+   "brand": "Branko",
+   "why": "denominazione diversa"
   },
   {
-   "shop": "callmewine",
-   "wine": "b172",
-   "title": "Barbera d'Alba Superiore Giacomo Fenocchio 2024",
-   "brand": "Fenocchio Giacomo",
+   "shop": "vinocom",
+   "wine": "b265",
+   "title": "Friuli Colli Orientali DOC Pinot Grigio Ramato Le Vigne di Zamò 202...",
+   "brand": "",
    "why": "produttore diverso"
   },
   {
@@ -2651,13 +2595,6 @@
    "wine": "b326",
    "title": "Vino Elementare Bianco Bellone Biologico 1Litro 2024",
    "brand": "Federici",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "vinocom",
-   "wine": "b265",
-   "title": "Friuli Colli Orientali DOC Pinot Grigio Ramato Le Vigne di Zamò 202...",
-   "brand": "",
    "why": "produttore diverso"
   },
   {
@@ -2675,24 +2612,24 @@
    "why": "la pagina aggiunge riserva"
   },
   {
+   "shop": "callmewine",
+   "wine": "b160",
+   "title": "Lacryma Christi Bianco '5 Viti' Bio Sorrentino 2023",
+   "brand": "Sorrentino Vini",
+   "why": "parole in più: 5 viti"
+  },
+  {
    "shop": "svinando",
    "wine": "b301",
-   "title": "\"Red Angel \" Pinot Nero Venezia Giulia IGT 2024",
+   "title": "\"Afix\" Riesling Venezia Giulia IGT 2024",
    "brand": "Jermann",
-   "why": "colore diverso"
+   "why": "denominazione o vitigno diverso: riesling"
   },
   {
    "shop": "vinocom",
    "wine": "b265",
    "title": "Collio DOC Clas Pinot Grigio Ramato Livon 2022 0,75 ℓ",
    "brand": "",
-   "why": "produttore diverso"
-  },
-  {
-   "shop": "tannico",
-   "wine": "b148",
-   "title": "Greco di Tufo DOCG \"Ariella\" 2022 - FeudiStudi, Feudi di San Gregorio",
-   "brand": "Feudi di San Gregorio",
    "why": "produttore diverso"
   },
   {
@@ -2703,11 +2640,18 @@
    "why": "produttore diverso"
   },
   {
-   "shop": "svinando",
-   "wine": "b301",
-   "title": "Chardonnay Venezia Giulia IGT 2025",
-   "brand": "Jermann",
-   "why": "denominazione o vitigno diverso: chardonnay"
+   "shop": "tannico",
+   "wine": "b148",
+   "title": "Greco di Tufo DOCG \"Ariella\" 2022 - FeudiStudi, Feudi di San Gregorio",
+   "brand": "Feudi di San Gregorio",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b160",
+   "title": "Vesuvio Bianco Sorrentino 2022",
+   "brand": "Sorrentino Vini",
+   "why": "denominazione diversa"
   },
   {
    "shop": "wineshop",
@@ -2717,11 +2661,11 @@
    "why": "denominazione diversa"
   },
   {
-   "shop": "bernabei",
-   "wine": "b326",
-   "title": "Bellone Federici 2025",
-   "brand": "Federici",
-   "why": "produttore diverso"
+   "shop": "svinando",
+   "wine": "b301",
+   "title": "\"Red Angel \" Pinot Nero Venezia Giulia IGT 2024",
+   "brand": "Jermann",
+   "why": "colore diverso"
   },
   {
    "shop": "vinocom",
@@ -2738,11 +2682,32 @@
    "why": "la pagina aggiunge classico"
   },
   {
+   "shop": "bernabei",
+   "wine": "b326",
+   "title": "Bellone Federici 2025",
+   "brand": "Federici",
+   "why": "produttore diverso"
+  },
+  {
    "shop": "svinando",
-   "wine": "b304",
-   "title": "Pinot Nero Isonzo Friuli DOC 2022",
-   "brand": "Masut da Rive",
-   "why": "denominazione o vitigno diverso: nero"
+   "wine": "b301",
+   "title": "Chardonnay Venezia Giulia IGT 2025",
+   "brand": "Jermann",
+   "why": "denominazione o vitigno diverso: chardonnay"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b160",
+   "title": "Lacryma Christi Rosso '5 Viti' Sorrentino 2023",
+   "brand": "Sorrentino Vini",
+   "why": "colore diverso"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b162",
+   "title": "Piedirosso Campi Flegrei 'Sette Vulcani' Salvatore Martusciello 2024",
+   "brand": "Salvatore Martusciello",
+   "why": "produttore diverso"
   },
   {
    "shop": "vinocom",
@@ -2761,22 +2726,22 @@
   {
    "shop": "svinando",
    "wine": "b304",
-   "title": "\"Sassirossi\" Isonzo Friuli DOC 2023",
+   "title": "Pinot Nero Isonzo Friuli DOC 2022",
    "brand": "Masut da Rive",
-   "why": "denominazione diversa"
-  },
-  {
-   "shop": "bernabei",
-   "wine": "b337",
-   "title": "Marqués De La Concordia Rioja Santiago Segundo Año 2023",
-   "brand": "Marques De La Concordia",
-   "why": "produttore diverso"
+   "why": "denominazione o vitigno diverso: nero"
   },
   {
    "shop": "vinocom",
    "wine": "b266",
    "title": "Colli Orientali del Friuli Picolit DOCG Vigna Petrussa 2019 375 ㎖",
    "brand": "",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "bernabei",
+   "wine": "b337",
+   "title": "Marqués De La Concordia Rioja Santiago Segundo Año 2023",
+   "brand": "Marques De La Concordia",
    "why": "produttore diverso"
   },
   {
@@ -2787,11 +2752,46 @@
    "why": "produttore diverso"
   },
   {
+   "shop": "svinando",
+   "wine": "b304",
+   "title": "\"Sassirossi\" Isonzo Friuli DOC 2023",
+   "brand": "Masut da Rive",
+   "why": "denominazione diversa"
+  },
+  {
    "shop": "callmewine",
-   "wine": "b182",
-   "title": "Albana di Romagna 'Codronchio' Fattoria Monticino Rosso 2023",
-   "brand": "Fattoria Monticino Rosso",
-   "why": "colore diverso"
+   "wine": "b165",
+   "title": "Aglianico del Taburno 'Apollo' Ocone 2022",
+   "brand": "Ocone",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "vinocom",
+   "wine": "b267",
+   "title": "Collio DOC Malvasia Pètris Venica & Venica 2024 0,75 ℓ",
+   "brand": "",
+   "why": "confezione con più vini"
+  },
+  {
+   "shop": "signorvino",
+   "wine": "b1053",
+   "title": "Confezione 6 bottiglie Delle Venezie Pinot Grigio Le Pezze",
+   "brand": "Signorvino",
+   "why": "formato o confezione diversa"
+  },
+  {
+   "shop": "callmewine",
+   "wine": "b165",
+   "title": "Aglianico del Taburno 'Vigna Pezza La Corte' Ocone 2015",
+   "brand": "Ocone",
+   "why": "produttore diverso"
+  },
+  {
+   "shop": "wineshop",
+   "wine": "b952",
+   "title": "Montefalco Sagrantino Adanti 2014",
+   "brand": "",
+   "why": "produttore diverso"
   },
   {
    "shop": "svinando",
@@ -2803,17 +2803,17 @@
  ],
  "perShop": {
   "tannico": {
-   "urls": 17294,
-   "candidates": 1072,
-   "opened": 826,
-   "ok": 169,
+   "urls": 17194,
+   "candidates": 1073,
+   "opened": 827,
+   "ok": 168,
    "noProduct": 0,
    "why": {
     "parole in più": 168,
-    "denominazione diversa": 72,
-    "produttore diverso": 230,
+    "denominazione diversa": 76,
+    "produttore diverso": 226,
     "la pagina aggiunge riserva": 42,
-    "formato o confezione diversa": 34,
+    "formato o confezione diversa": 36,
     "la pagina aggiunge frizzante": 7,
     "la pagina aggiunge cru": 2,
     "la pagina aggiunge superiore": 25,
@@ -2867,14 +2867,14 @@
    }
   },
   "vinocom": {
-   "urls": 7524,
+   "urls": 7473,
    "candidates": 709,
    "opened": 583,
    "ok": 142,
    "noProduct": 0,
    "why": {
     "parole in più": 62,
-    "denominazione diversa": 62,
+    "denominazione diversa": 61,
     "la pagina aggiunge riserva": 32,
     "formato o confezione diversa": 26,
     "denominazione o vitigno diverso": 12,
@@ -2893,7 +2893,7 @@
     "manca il nome etichetta": 3,
     "la pagina aggiunge brut": 2,
     "la pagina non dice riserva": 1,
-    "la pagina aggiunge vendemmia": 1,
+    "la pagina aggiunge vendemmia": 2,
     "la pagina aggiunge selezione": 2,
     "la pagina aggiunge grappa": 1,
     "la pagina aggiunge passito": 1,
@@ -2903,7 +2903,7 @@
    }
   },
   "callmewine": {
-   "urls": 11162,
+   "urls": 11192,
    "candidates": 845,
    "opened": 698,
    "ok": 174,
@@ -2937,7 +2937,7 @@
    }
   },
   "signorvino": {
-   "urls": 1085,
+   "urls": 1074,
    "candidates": 97,
    "opened": 97,
    "ok": 1,
@@ -2953,17 +2953,17 @@
    }
   },
   "xtrawine": {
-   "urls": 8077,
-   "candidates": 641,
-   "opened": 535,
+   "urls": 7962,
+   "candidates": 634,
+   "opened": 532,
    "ok": 134,
-   "noProduct": 60,
+   "noProduct": 57,
    "why": {
     "denominazione diversa": 53,
-    "la pagina aggiunge riserva": 39,
+    "la pagina aggiunge riserva": 40,
     "la pagina aggiunge superiore": 20,
     "parole in più": 60,
-    "produttore diverso": 99,
+    "produttore diverso": 98,
     "la pagina non dice superiore": 6,
     "la pagina aggiunge brut": 4,
     "denominazione o vitigno diverso": 4,
@@ -2989,8 +2989,8 @@
    }
   },
   "bottleofitaly": {
-   "urls": 23455,
-   "candidates": 944,
+   "urls": 23472,
+   "candidates": 945,
    "opened": 752,
    "ok": 172,
    "noProduct": 0,
@@ -3026,17 +3026,18 @@
   "svinando": {
    "urls": 11290,
    "candidates": 423,
-   "opened": 401,
-   "ok": 58,
+   "opened": 403,
+   "ok": 53,
    "noProduct": 42,
    "why": {
     "la pagina aggiunge superiore": 5,
-    "la pagina aggiunge riserva": 17,
-    "pagina 404": 2,
-    "denominazione diversa": 40,
-    "produttore diverso": 134,
-    "parole in più": 40,
+    "la pagina aggiunge riserva": 18,
+    "pagina 404": 10,
+    "denominazione diversa": 41,
+    "produttore diverso": 132,
+    "parole in più": 39,
     "colore diverso": 12,
+    "pagina 503": 1,
     "denominazione o vitigno diverso": 13,
     "confezione con più vini": 1,
     "la pagina aggiunge classico": 2,
@@ -3048,7 +3049,6 @@
     "la pagina non dice superiore": 3,
     "la pagina aggiunge spumante": 1,
     "la pagina aggiunge vecchie": 1,
-    "la pagina aggiunge vendemmia": 1,
     "la pagina aggiunge passito": 1,
     "la pagina aggiunge vin": 1,
     "la pagina aggiunge selezione": 2,
@@ -3057,7 +3057,7 @@
    }
   },
   "wineshop": {
-   "urls": 1979,
+   "urls": 1980,
    "candidates": 106,
    "opened": 96,
    "ok": 8,
@@ -3075,28 +3075,6 @@
   }
  },
  "samples": {
-  "signorvino": {
-   "url": "https://www.signorvino.com/it/vini/greco_di_tuffo_cutizzi-VFB00435+2024750.html",
-   "read": {
-    "name": "Greco Di Tuffo Cutizzi",
-    "brand": "Signorvino",
-    "price": 14.9,
-    "currency": "EUR",
-    "avail": null,
-    "evidence": "Greco Di Tuffo Cutizzi "
-   },
-   "ld": [
-    "{\n    \"@context\": \"https://schema.org/\",\n    \"@type\": \"Product\",\n    \"name\": \"Greco Di Tuffo Cutizzi\",\n    \"description\": \"Greco Di Tufo Cutizzi\",\n    \"category\": \"SGV_Wines_White\",\n    \"sku\": \"VFB00435 2024750\",\n    \"brand\": {\n        \"@type\": \"Brand\",\n        \"name\": \"Signorvino\"\n    },\n    \"image\": [\n    \n        \"https://www.signorvino.com/dw/image/v2/BLCF_PRD/on/demandware.static/-/Sites-SGV_EC_COM/default/dw08487a0f/images/VFB004352024-F.png?sw=500\",\n    \n        \"https://www.signorvino.com/dw/image/v2/BLCF_PRD/on/demandware.static/-/Sites-SGV_EC_COM/default/dwc6326cb0/images/VFB004352024-D2.png?sw=500\"\n    \n    ],\n    \"offers\": {\n        \"@type\": \"Offer\",\n        \"price\": \"14.9\",\n        \"priceCurrency\": \"EUR\",\n        \"url\": \"https://production-eu05-calzedonia.demandware.net/it/vini/greco_di_tuffo_cutizzi-VFB00435+2024750.html\",\n        \"itemCondition\": \"https://schema.org/NewCondition\"\n    }\n}"
-   ],
-   "metas": [
-    "<meta itemprop=\"priceCurrency\" content=\"EUR\" />",
-    "<meta itemprop=\"price\" content=\"14.9\" />",
-    "<meta itemprop=\"priceCurrency\" content=\"EUR\" />",
-    "<meta itemprop=\"price\" content=\"29.9\" />",
-    "<meta itemprop=\"priceCurrency\" content=\"EUR\" />",
-    "<meta itemprop=\"price\" content=\"9.9\" />"
-   ]
-  },
   "wineshop": {
    "url": "https://www.wineshop.it/it/cerasuolo-d-abruzzo-tenuta-ulisse.html",
    "read": {
@@ -3134,6 +3112,28 @@
     "<meta property=\"product:price:currency\"\n      content=\"EUR\"/>"
    ]
   },
+  "signorvino": {
+   "url": "https://www.signorvino.com/it/vini/greco_di_tuffo_cutizzi-VFB00435+2024750.html",
+   "read": {
+    "name": "Greco Di Tuffo Cutizzi",
+    "brand": "Signorvino",
+    "price": 14.9,
+    "currency": "EUR",
+    "avail": null,
+    "evidence": "Greco Di Tuffo Cutizzi "
+   },
+   "ld": [
+    "{\n    \"@context\": \"https://schema.org/\",\n    \"@type\": \"Product\",\n    \"name\": \"Greco Di Tuffo Cutizzi\",\n    \"description\": \"Greco Di Tufo Cutizzi\",\n    \"category\": \"SGV_Wines_White\",\n    \"sku\": \"VFB00435 2024750\",\n    \"brand\": {\n        \"@type\": \"Brand\",\n        \"name\": \"Signorvino\"\n    },\n    \"image\": [\n    \n        \"https://www.signorvino.com/dw/image/v2/BLCF_PRD/on/demandware.static/-/Sites-SGV_EC_COM/default/dw08487a0f/images/VFB004352024-F.png?sw=500\",\n    \n        \"https://www.signorvino.com/dw/image/v2/BLCF_PRD/on/demandware.static/-/Sites-SGV_EC_COM/default/dwc6326cb0/images/VFB004352024-D2.png?sw=500\"\n    \n    ],\n    \"offers\": {\n        \"@type\": \"Offer\",\n        \"price\": \"14.9\",\n        \"priceCurrency\": \"EUR\",\n        \"url\": \"https://production-eu05-calzedonia.demandware.net/it/vini/greco_di_tuffo_cutizzi-VFB00435+2024750.html\",\n        \"itemCondition\": \"https://schema.org/NewCondition\"\n    }\n}"
+   ],
+   "metas": [
+    "<meta itemprop=\"priceCurrency\" content=\"EUR\" />",
+    "<meta itemprop=\"price\" content=\"14.9\" />",
+    "<meta itemprop=\"priceCurrency\" content=\"EUR\" />",
+    "<meta itemprop=\"price\" content=\"29.9\" />",
+    "<meta itemprop=\"priceCurrency\" content=\"EUR\" />",
+    "<meta itemprop=\"price\" content=\"9.9\" />"
+   ]
+  },
   "vinocom": {
    "url": "https://www.vino.com/dettaglio/abruzzo-doc-pecorino-giocheremo-con-i-fiori-torre-dei-beati-2025.html",
    "read": {
@@ -3146,23 +3146,8 @@
    },
    "ld": [],
    "metas": [
-    "<meta itemprop=\"priceValidUntil\" content=\"2027-12-04\"/>"
+    "<meta itemprop=\"priceValidUntil\" content=\"2027-12-07\"/>"
    ]
-  },
-  "callmewine": {
-   "url": "https://www.callmewine.com/pecorino-giocheremo-con-i-fiori-torre-dei-beati-2025-P66655.htm",
-   "read": {
-    "name": "Pecorino 'Giocheremo con i Fiori' Torre dei Beati 2025",
-    "brand": "Torre dei Beati",
-    "price": 15.5,
-    "currency": "EUR",
-    "avail": 1,
-    "evidence": "Pecorino 'Giocheremo con i Fiori' Torre dei Beati 2025 | Callmewine "
-   },
-   "ld": [
-    "{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"Pecorino 'Giocheremo con i Fiori' Torre dei Beati 2025\",\"description\":\"\\u003Cp>Il Pecorino \\\"Giocheremo con i Fiori\\\" è un vino bianco abruzzese di medio corpo. È caratterizzato da note floreali e agrumate e da un gusto morbido, fresco e fragrante, arricchito da tonalità erbacee e minerali di grande espressività\\u003C/p>\",\"url\":\"https://www.callmewine.com/pecorino-giocheremo-con-i-fiori-torre-dei-beati-2025-P66655.htm\",\"sku\":\"25V00147\",\"mpn\":\"CALLMEWINE25V00147\",\"image\":[{\"@type\":\"ImageObject\",\"url\":\"https://cdn.shopify.com/s/files/1/0650/4356/2708/files/pecorino-giocheremo-con-i-fiori-torre-dei-beati-2025-305922_5d90fa78-7e57-4647-ab39-c9463453afb8.png?v=1793208162&width=500&height=899\",\"caption\":\"Bottiglia di Pecorino 'Giocheremo con i Fiori' Torre dei Beati 2025\"}],\"brand\":{\"@type\":\"Brand\",\"name\":\"Torre dei Beati\"},\"category\":\"Vini > Vini Bianchi > Vini Bianchi Abruzzo > Pecorino > Pecorino 'Giocheremo con i Fiori' Torre dei Beati 2025\",\"countryOfOrigin\":{\"@type\":\"Country\",\"name\":\"Italia\"},\"offers\":{\"@type\":\"Offer\",\"url\":\"https://www.callmewine.com/pecorino-giocheremo-con-i-fiori-torre-dei-beati-2025-P66655.htm\",\"priceCurrency\":\"EUR\",\"price\":\"15.5\",\"itemCondition\":\"http://schema.org/NewCondition\",\"availability\":\"http://schema.org/PreOrder\",\"availableDeliveryMethod\":[\"https://schema.org/ParcelService\",\"https://schema.org/OnSitePickup\"],\"shippingDetails\":{\"@type\":\"OfferShippingDetails\",\"shippingRate\":{\"@type\":\"Moneta"
-   ],
-   "metas": []
   },
   "svinando": {
    "url": "https://www.svinando.com/torre-dei-beati-rosa-ae-cerasuolo-dabruzzo-doc-2025",
@@ -3179,6 +3164,21 @@
    ],
    "metas": []
   },
+  "callmewine": {
+   "url": "https://www.callmewine.com/pecorino-giocheremo-con-i-fiori-torre-dei-beati-2025-P66655.htm",
+   "read": {
+    "name": "Pecorino 'Giocheremo con i Fiori' Torre dei Beati 2025",
+    "brand": "Torre dei Beati",
+    "price": 15.5,
+    "currency": "EUR",
+    "avail": 1,
+    "evidence": "Pecorino 'Giocheremo con i Fiori' Torre dei Beati 2025 | Callmewine "
+   },
+   "ld": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"Pecorino 'Giocheremo con i Fiori' Torre dei Beati 2025\",\"description\":\"\\u003Cp>Il Pecorino \\\"Giocheremo con i Fiori\\\" è un vino bianco abruzzese di medio corpo. È caratterizzato da note floreali e agrumate e da un gusto morbido, fresco e fragrante, arricchito da tonalità erbacee e minerali di grande espressività\\u003C/p>\",\"url\":\"https://www.callmewine.com/pecorino-giocheremo-con-i-fiori-torre-dei-beati-2025-P66655.htm\",\"sku\":\"25V00147\",\"mpn\":\"CALLMEWINE25V00147\",\"image\":[{\"@type\":\"ImageObject\",\"url\":\"https://cdn.shopify.com/s/files/1/0650/4356/2708/files/pecorino-giocheremo-con-i-fiori-torre-dei-beati-2025-305922_5d90fa78-7e57-4647-ab39-c9463453afb8.png?v=1793208162&width=500&height=899\",\"caption\":\"Bottiglia di Pecorino 'Giocheremo con i Fiori' Torre dei Beati 2025\"}],\"brand\":{\"@type\":\"Brand\",\"name\":\"Torre dei Beati\"},\"category\":\"Vini > Vini Bianchi > Vini Bianchi Abruzzo > Pecorino > Pecorino 'Giocheremo con i Fiori' Torre dei Beati 2025\",\"countryOfOrigin\":{\"@type\":\"Country\",\"name\":\"Italia\"},\"offers\":{\"@type\":\"Offer\",\"url\":\"https://www.callmewine.com/pecorino-giocheremo-con-i-fiori-torre-dei-beati-2025-P66655.htm\",\"priceCurrency\":\"EUR\",\"price\":\"15.5\",\"itemCondition\":\"http://schema.org/NewCondition\",\"availability\":\"http://schema.org/PreOrder\",\"availableDeliveryMethod\":[\"https://schema.org/ParcelService\",\"https://schema.org/OnSitePickup\"],\"shippingDetails\":{\"@type\":\"OfferShippingDetails\",\"shippingRate\":{\"@type\":\"Moneta"
+   ],
+   "metas": []
+  },
   "tannico": {
    "url": "https://www.tannico.it/products/cerasuolo-d-abruzzo-doc-baldovino-2025-tenuta-i-fauri",
    "read": {
@@ -3186,7 +3186,7 @@
     "brand": "Tenuta I Fauri",
     "price": 11.5,
     "currency": "EUR",
-    "avail": 1,
+    "avail": 0,
     "evidence": "\n  Cerasuolo d'Abruzzo DOC \"Baldovino\" 2025 - Tenuta I Fauri\n &ndash; Tannico Cerasuolo d'Abruzzo DOC \"Baldovino\" 2025 - Tenuta I Fauri"
    },
    "ld": [
